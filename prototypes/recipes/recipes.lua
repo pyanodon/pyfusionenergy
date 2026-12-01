@@ -117,7 +117,7 @@ RECIPE {
 }
 
 if mods.pyrawores then
-    RECIPE("molybdenum-plate"):add_ingredient_unsafe {type = "fluid", name = "hydrogen", amount = 100}.category = "electrolyzer"
+    RECIPE("molybdenum-plate"):add_ingredient_unsafe {type = "fluid", name = "hydrogen", amount = 100}:replace_category("chemistry", "electrolyzer")
 end
 
 RECIPE {
@@ -230,7 +230,7 @@ RECIPE {
 }
 
 if mods.pyrawores then
-    RECIPE("sodium-chlorate"):remove_ingredient("water-saline"):add_ingredient_unsafe {type = "item", name = "salt", amount = 10}.category = "electrolyzer"
+    RECIPE("sodium-chlorate"):remove_ingredient("water-saline"):add_ingredient_unsafe {type = "item", name = "salt", amount = 10}:replace_category("chemistry", "electrolyzer")
 end
 
 RECIPE {
@@ -287,7 +287,7 @@ RECIPE {
 }
 
 if mods.pyrawores then
-    RECIPE("super-alloy"):replace_ingredient_unsafe("steel-plate", "nickel-plate"):add_ingredient_unsafe {type = "item", name = "aramid", amount = 1}.category = "py-rawores-smelter"
+    RECIPE("super-alloy"):replace_ingredient_unsafe("steel-plate", "nickel-plate"):add_ingredient_unsafe {type = "item", name = "aramid", amount = 1}:replace_category("advanced-foundry", "py-rawores-smelter")
 end
 
 RECIPE {
@@ -662,7 +662,7 @@ RECIPE {
 }
 
 if mods.pyrawores then
-    RECIPE("calcinate-separation"):add_result {type = "item", name = "ore-quartz", amount = 1, probability = 0.6}
+    RECIPE("calcinate-separation"):add_result {type = "item", name = "ore-quartz", amount = 1, independent_probability = 0.6}
 end
 
 RECIPE {
@@ -943,7 +943,7 @@ RECIPE {
 }:add_unlock("nenbit-matrix")
 
 if mods.pyrawores then
-    RECIPE("nbti-alloy"):replace_ingredient_unsafe("steel-plate", "titanium-plate"):add_ingredient_unsafe {type = "fluid", name = "nitrogen", amount = 150}.category = "py-rawores-smelter"
+    RECIPE("nbti-alloy"):replace_ingredient_unsafe("steel-plate", "titanium-plate"):add_ingredient_unsafe {type = "fluid", name = "nitrogen", amount = 150}:replace_category("advanced-foundry", "py-rawores-smelter")
 end
 
 RECIPE {
@@ -1075,7 +1075,7 @@ RECIPE {
 }
 
 if mods.pyhightech then
-    RECIPE("deposited-core").category = "nano"
+    RECIPE("deposited-core"):replace_category("gas-separator", "nano")
 end
 
 RECIPE {
@@ -1633,7 +1633,7 @@ RECIPE {
 }
 
 if mods.pyrawores then
-    RECIPE("agzn-alloy"):replace_ingredient_unsafe("iron-plate", "silver-plate"):replace_ingredient_unsafe("stone", "zinc-plate").category = "py-rawores-smelter"
+    RECIPE("agzn-alloy"):replace_ingredient_unsafe("iron-plate", "silver-plate"):replace_ingredient_unsafe("stone", "zinc-plate"):replace_category("advanced-foundry", "py-rawores-smelter")
 end
 
 RECIPE {
