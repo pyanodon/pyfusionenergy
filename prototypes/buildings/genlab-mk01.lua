@@ -13,7 +13,7 @@ RECIPE {
     energy_required = 1,
     enabled = false,
     ingredients = {
-        {type = "item", name = "pipe",            amount = 10}, --pyindustry niobium-pipe
+        {type = "item", name = "niobium-pipe",    amount = 10}, --pyindustry niobium-pipe
         {type = "item", name = "steam-engine",    amount = 2},
         {type = "item", name = "gasifier",        amount = 2},
         {type = "item", name = "nexelit-plate",   amount = 30},
@@ -25,6 +25,10 @@ RECIPE {
         {type = "item", name = "genlab-mk01", amount = 1}
     }
 }
+
+if mods.pyrawores and not mods["pyalienlife"] then
+    RECIPE("genlab-mk01"):add_ingredient_unsafe {type = "item", name = "glass", amount = 50}
+end
 
 ITEM {
     type = "item",
