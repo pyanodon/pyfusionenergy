@@ -1,21 +1,21 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "rich-gas",
     categories = {"distilator"},
     enabled = false,
     energy_required = 6,
     ingredients = {
-        {type = "fluid", name = "high-purified-gas", amount = 100}
+        {type = "fluid", name = "high-purified-gas", amount = 100},
     },
     results = {
         {type = "fluid", name = "rich-gas",        amount = 80},
         {type = "fluid", name = "methanol",        amount = 10},
-        {type = "fluid", name = "helium-rich-gas", amount = 10}
+        {type = "fluid", name = "helium-rich-gas", amount = 10},
     },
-    main_product = "rich-gas"
+    main_product = "rich-gas",
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "rich-gas",
     icon = "__pyfusionenergygraphics__/graphics/icons/rich-gas.png",
@@ -26,5 +26,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-fusion-fluids",
-    order = "d"
+    order = "d",
 }

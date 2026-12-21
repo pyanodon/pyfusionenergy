@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "heavy-water",
     categories = {"quenching-tower"},
@@ -6,14 +6,14 @@ RECIPE {
     energy_required = 6,
     ingredients = {
         {type = "item",  name = "sulfur",          amount = 5},
-        {type = "fluid", name = "pressured-water", amount = 1000}
+        {type = "fluid", name = "pressured-water", amount = 1000},
     },
     results = {
-        {type = "fluid", name = "heavy-water", amount = 10}
-    }
+        {type = "fluid", name = "heavy-water", amount = 10},
+    },
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "heavy-water",
     icon = "__pyfusionenergygraphics__/graphics/icons/heavy-water.png",
@@ -24,5 +24,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-fusion-fluids",
-    order = "c"
+    order = "c",
 }

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mo-mine",
     energy_required = 0.5,
@@ -9,14 +9,14 @@ RECIPE {
         {type = "item", name = "engine-unit",           amount = 4},
         {type = "item", name = "nbfe-alloy",            amount = 30},
         {type = "item", name = "steel-plate",           amount = 100},
-        {type = "item", name = "electronic-circuit",    amount = 30}
+        {type = "item", name = "electronic-circuit",    amount = 30},
     },
     results = {
-        {type = "item", name = "mo-mine", amount = 1}
-    }
+        {type = "item", name = "mo-mine", amount = 1},
+    },
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "mo-mine",
     icon = "__pyfusionenergygraphics__/graphics/icons/mo-mine.png",
@@ -25,10 +25,10 @@ ITEM {
     subgroup = "py-fusion-buildings-miners",
     order = "a",
     place_result = "mo-mine",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "mining-drill",
     name = "mo-mine",
     icon = "__pyfusionenergygraphics__/graphics/icons/mo-mine.png",
@@ -53,7 +53,7 @@ ENTITY {
         effectivity = 8,
         fuel_inventory_size = 1,
         emissions_per_minute = {
-            pollution = 0.06
+            pollution = 0.06,
         },
         smoke =
         {
@@ -66,8 +66,8 @@ ENTITY {
                 frequency = 20,
                 starting_vertical_speed = 0.1,
                 vertical_speed_slowdown = 1,
-                starting_frame_deviation = 60
-            }
+                starting_frame_deviation = 60,
+            },
         },
     },
     energy_usage = "550kW",
@@ -76,7 +76,7 @@ ENTITY {
     radius_visualisation_picture = {
         filename = "__base__/graphics/entity/electric-mining-drill/electric-mining-drill-radius-visualization.png",
         width = 12,
-        height = 12
+        height = 12,
     },
     circuit_connector = circuit_connector_definitions["molybdenum-mine"],
     circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
@@ -90,7 +90,7 @@ ENTITY {
                     line_length = 18,
                     frame_count = 120,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-55, -26)
+                    shift = util.by_pixel(-55, -26),
                 },
                 {
                     filename = "__pyfusionenergygraphics__/graphics/entity/mo-mine/right.png",
@@ -99,7 +99,7 @@ ENTITY {
                     line_length = 18,
                     frame_count = 120,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(54, -26)
+                    shift = util.by_pixel(54, -26),
                 },
                 {
                     filename = "__pyfusionenergygraphics__/graphics/entity/mo-mine/sh-1.png",
@@ -109,7 +109,7 @@ ENTITY {
                     frame_count = 120,
                     draw_as_shadow = true,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(-33, 23)
+                    shift = util.by_pixel(-33, 23),
                 },
                 {
                     filename = "__pyfusionenergygraphics__/graphics/entity/mo-mine/sh-2.png",
@@ -119,14 +119,14 @@ ENTITY {
                     frame_count = 120,
                     draw_as_shadow = true,
                     animation_speed = 0.2,
-                    shift = util.by_pixel(72, 23)
+                    shift = util.by_pixel(72, 23),
                 },
-            }
+            },
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyfusionenergygraphics__/sounds/regolite-mine.ogg", volume = 1.0},
         idle_sound = {filename = "__pyfusionenergygraphics__/sounds/regolite-mine.ogg", volume = 0.3},
-    }
+    },
 }

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "vpulp-precip",
     categories = {"agitator"},
@@ -7,24 +7,24 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "vpulp5",           amount = 100},
         {type = "fluid", name = "water",            amount = 200},
-        {type = "item",  name = "sodium-bisulfate", amount = 1}
+        {type = "item",  name = "sodium-bisulfate", amount = 1},
     },
     results = {
         {type = "fluid", name = "vpulp-precip",   amount = 100},
-        {type = "item",  name = "vanadium-oxide", amount = 1,  independent_probability = 0.2}
+        {type = "item",  name = "vanadium-oxide", amount = 1,  independent_probability = 0.2},
     },
     main_product = "vpulp-precip",
     icon = "__pyfusionenergygraphics__/graphics/icons/agitation-vpulp-precip.png",
     icon_size = 32,
     subgroup = "py-fusion-fluids",
-    order = "m"
+    order = "m",
 }
 
 if mods.pyhightech then
     RECIPE("vpulp-precip"):replace_ingredient_unsafe("water", {type = "fluid", name = "ammonia", amount = 200})
 end
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "vpulp-precip",
     icon = "__pyfusionenergygraphics__/graphics/icons/vpulp-precip.png",
@@ -35,5 +35,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-fusion-fluids",
-    order = "k"
+    order = "k",
 }

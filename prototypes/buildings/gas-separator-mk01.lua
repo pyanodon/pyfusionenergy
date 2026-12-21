@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gas-separator-mk01",
     energy_required = 1,
@@ -9,14 +9,14 @@ RECIPE {
         {type = "item", name = "electronic-circuit",  amount = 30},
         {type = "item", name = "steel-plate",         amount = 50},
         {type = "item", name = "nichrome",            amount = 30},
-        {type = "item", name = "chemical-plant-mk01", amount = 2}
+        {type = "item", name = "chemical-plant-mk01", amount = 2},
     },
     results = {
-        {type = "item", name = "gas-separator-mk01", amount = 1}
-    }
+        {type = "item", name = "gas-separator-mk01", amount = 1},
+    },
 }:add_unlock("helium-processing-mk02")
 
-ITEM {
+ITEM{
     type = "item",
     name = "gas-separator-mk01",
     icon = "__pyfusionenergygraphics__/graphics/icons/gas-separator-mk01.png",
@@ -25,10 +25,10 @@ ITEM {
     subgroup = "py-fusion-buildings-mk01",
     order = "c",
     place_result = "gas-separator-mk01",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "gas-separator-mk01",
     icon = "__pyfusionenergygraphics__/graphics/icons/gas-separator-mk01.png",
@@ -50,7 +50,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 0.06
+            pollution = 0.06,
         },
     },
     energy_usage = "450kW",
@@ -70,7 +70,7 @@ ENTITY {
                             width = 241,
                             height = 265,
                             line_length = 8,
-                            animation_speed = 0.3
+                            animation_speed = 0.3,
                         },
                         {
                             filename = "__pyfusionenergygraphics__/graphics/entity/gas-separator/on-mask.png",
@@ -79,11 +79,11 @@ ENTITY {
                             height = 265,
                             line_length = 8,
                             animation_speed = 0.3,
-                            tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
-                        }
-                    }
-                }
-            }
+                            tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
+                        },
+                    },
+                },
+            },
         },
         animation = {
             layers = {
@@ -92,7 +92,7 @@ ENTITY {
                     width = 241,
                     height = 265,
                     frame_count = 1,
-                    shift = {0.2, -0.635}
+                    shift = {0.2, -0.635},
                 },
                 {
                     filename = "__pyfusionenergygraphics__/graphics/entity/gas-separator/off-mask.png",
@@ -100,9 +100,9 @@ ENTITY {
                     height = 265,
                     frame_count = 1,
                     shift = {0.2, -0.635},
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
-                }
-            }
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
+                },
+            },
         },
     },
     fluid_boxes_off_when_no_fluid_recipe = true,
@@ -113,7 +113,7 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {-0.0, -0.95}, nil, nil),
             pipe_covers = py.pipe_covers(true, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {2.0, -3.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "output", position = {2.0, -3.0}, direction = defines.direction.north}},
         },
         --North2
         {
@@ -121,7 +121,7 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {-0.0, -0.95}, nil, nil),
             pipe_covers = py.pipe_covers(true, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {-2.0, -3.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "output", position = {-2.0, -3.0}, direction = defines.direction.north}},
         },
         --North3
         {
@@ -129,7 +129,7 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {-0.0, -0.95}, nil, nil),
             pipe_covers = py.pipe_covers(true, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {0.0, -3.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "output", position = {0.0, -3.0}, direction = defines.direction.north}},
         },
         --South
         {
@@ -137,7 +137,7 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {-0.00, -0.95}, nil, nil),
             pipe_covers = py.pipe_covers(true, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {-1.0, 3.0}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "input", position = {-1.0, 3.0}, direction = defines.direction.south}},
         },
         --South2
         {
@@ -145,7 +145,7 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {-0.00, -0.95}, nil, nil),
             pipe_covers = py.pipe_covers(true, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {1.0, 3.0}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "input", position = {1.0, 3.0}, direction = defines.direction.south}},
         },
     },
     impact_category = "metal-large",

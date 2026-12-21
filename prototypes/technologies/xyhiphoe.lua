@@ -1,5 +1,5 @@
 if not mods["pyalienlife"] then
-    TECHNOLOGY {
+    TECHNOLOGY{
         type = "technology",
         name = "xyhiphoe",
         icon = "__pyfusionenergygraphics__/graphics/technology/water-invertebrates.png",
@@ -12,9 +12,9 @@ if not mods["pyalienlife"] then
             ingredients = {
                 {"automation-science-pack", 1},
                 {"logistic-science-pack",   1},
-                {"chemical-science-pack",   1}
+                {"chemical-science-pack",   1},
             },
-            time = 70
-        }
+            time = 70,
+        },
     }
 end

@@ -3,11 +3,11 @@ local pipe = {
         filename = "__pyfusionenergygraphics__/graphics/entity/genlab/bottom.png",
         priority = "extra-high",
         width = 224,
-        height = 257
-    }
+        height = 257,
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "genlab-mk01",
     energy_required = 1,
@@ -18,19 +18,19 @@ RECIPE {
         {type = "item", name = "gasifier",        amount = 2},
         {type = "item", name = "nexelit-plate",   amount = 30},
         {type = "item", name = "steel-plate",     amount = 40},
-        {type = "item", name = "iron-gear-wheel", amount = 30} --updated-bob nitinol-bearing
+        {type = "item", name = "iron-gear-wheel", amount = 30}, --updated-bob nitinol-bearing
         --add glass
     },
     results = {
-        {type = "item", name = "genlab-mk01", amount = 1}
-    }
+        {type = "item", name = "genlab-mk01", amount = 1},
+    },
 }
 
 if mods.pyrawores and not mods["pyalienlife"] then
-    RECIPE("genlab-mk01"):add_ingredient_unsafe {type = "item", name = "glass", amount = 50}
+    RECIPE("genlab-mk01"):add_ingredient_unsafe{type = "item", name = "glass", amount = 50}
 end
 
-ITEM {
+ITEM{
     type = "item",
     name = "genlab-mk01",
     icon = "__pyfusionenergygraphics__/graphics/icons/genlab-mk01.png",
@@ -39,10 +39,10 @@ ITEM {
     subgroup = "py-fusion-buildings-mk01",
     order = "d",
     place_result = "genlab-mk01",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "genlab-mk01",
     icon = "__pyfusionenergygraphics__/graphics/icons/genlab-mk01.png",
@@ -64,7 +64,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 0.06
+            pollution = 0.06,
         },
     },
     energy_usage = "250kW",
@@ -83,8 +83,8 @@ ENTITY {
                     line_length = 14,
                     animation_speed = 0.3,
                     priority = "medium",
-                    run_mode = "forward-then-backward"
-                }
+                    run_mode = "forward-then-backward",
+                },
             },
             {
                 north_position = {-0.0, -3.156},
@@ -98,8 +98,8 @@ ENTITY {
                     height = 64,
                     line_length = 9,
                     animation_speed = 0.5,
-                    priority = "high"
-                }
+                    priority = "high",
+                },
             },
             {
                 north_position = {2.0, -0.556},
@@ -113,9 +113,9 @@ ENTITY {
                     height = 96,
                     line_length = 20,
                     animation_speed = 0.5,
-                    priority = "high"
-                }
-            }
+                    priority = "high",
+                },
+            },
         },
         animation = {
             layers = {
@@ -124,7 +124,7 @@ ENTITY {
                     width = 224,
                     height = 257,
                     frame_count = 1,
-                    shift = {-0.00, -0.15}
+                    shift = {-0.00, -0.15},
                 },
                 {
                     filename = "__pyfusionenergygraphics__/graphics/entity/genlab/off-mask.png",
@@ -132,9 +132,9 @@ ENTITY {
                     height = 257,
                     frame_count = 1,
                     shift = {-0.00, -0.15},
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
-                }
-            }
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
+                },
+            },
         },
     },
     fluid_boxes_off_when_no_fluid_recipe = true,
@@ -145,7 +145,7 @@ ENTITY {
             pipe_covers = py.pipe_covers(true, true, true, true),
             volume = 100,
             pipe_connections = {{flow_direction = "output", position = {-2.0, -3.0}, direction = defines.direction.north}},
-            priority = "extra-high"
+            priority = "extra-high",
         },
         {
             production_type = "input",
@@ -153,7 +153,7 @@ ENTITY {
             pipe_covers = py.pipe_covers(true, true, true, true),
             volume = 100,
             pipe_connections = {{flow_direction = "input", position = {2.0, 3.0}, direction = defines.direction.south}},
-            priority = "extra-high"
+            priority = "extra-high",
         },
     },
     impact_category = "metal-large",

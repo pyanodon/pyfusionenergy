@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "helium-processing",
     icon = "__pyfusionenergygraphics__/graphics/technology/helium-processing-mk01.png",
@@ -8,28 +8,28 @@ TECHNOLOGY {
     effects = {
         {
             type = "unlock-recipe",
-            recipe = "compressor-mk01"
+            recipe = "compressor-mk01",
         },
         {
             type = "unlock-recipe",
-            recipe = "purified-air"
+            recipe = "purified-air",
         },
         {
             type = "unlock-recipe",
-            recipe = "cool-air"
+            recipe = "cool-air",
         },
         {
             type = "unlock-recipe",
-            recipe = "cold-clean-air"
+            recipe = "cold-clean-air",
         },
         {
             type = "unlock-recipe",
-            recipe = "liquid-pure-air"
+            recipe = "liquid-pure-air",
         },
         {
             type = "unlock-recipe",
-            recipe = "liquid-air-distilation"
-        }
+            recipe = "liquid-air-distilation",
+        },
     },
     unit = {
         count = 40,
@@ -37,8 +37,8 @@ TECHNOLOGY {
             {"automation-science-pack", 3},
             {"logistic-science-pack",   2},
             {"chemical-science-pack",   2},
-            {"production-science-pack", 1}
+            {"production-science-pack", 1},
         },
-        time = 75
-    }
+        time = 75,
+    },
 }

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "regolite-mine",
     energy_required = 0.5,
@@ -9,18 +9,18 @@ RECIPE {
         {type = "item", name = "jaw-crusher",         amount = 1},
         {type = "item", name = "nbfe-alloy",          amount = 20},
         {type = "item", name = "super-alloy",         amount = 50},
-        {type = "item", name = "advanced-circuit",    amount = 40} --updated-bob basic-electronic-circuit-board
+        {type = "item", name = "advanced-circuit",    amount = 40}, --updated-bob basic-electronic-circuit-board
     },
     results = {
-        {type = "item", name = "regolite-mine", amount = 1}
-    }
+        {type = "item", name = "regolite-mine", amount = 1},
+    },
 }
 
 if mods.pyrawores then
-    RECIPE("regolite-mine"):replace_ingredient_unsafe("iron-plate", "titanium-plate"):add_ingredient_unsafe {type = "item", name = "automated-factory-mk02", amount = 1}
+    RECIPE("regolite-mine"):replace_ingredient_unsafe("iron-plate", "titanium-plate"):add_ingredient_unsafe{type = "item", name = "automated-factory-mk02", amount = 1}
 end
 
-ITEM {
+ITEM{
     type = "item",
     name = "regolite-mine",
     icon = "__pyfusionenergygraphics__/graphics/icons/regolite-mine.png",
@@ -29,10 +29,10 @@ ITEM {
     subgroup = "py-fusion-buildings-miners",
     order = "a",
     place_result = "regolite-mine",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "mining-drill",
     name = "regolite-mine",
     icon = "__pyfusionenergygraphics__/graphics/icons/regolite-mine.png",
@@ -53,7 +53,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 0.06
+            pollution = 0.06,
         },
     },
     energy_usage = "770kW",
@@ -62,7 +62,7 @@ ENTITY {
     radius_visualisation_picture = {
         filename = "__base__/graphics/entity/electric-mining-drill/electric-mining-drill-radius-visualization.png",
         width = 12,
-        height = 12
+        height = 12,
     },
     circuit_connector = circuit_connector_definitions["regolite-mine"],
     circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
@@ -76,7 +76,7 @@ ENTITY {
                     line_length = 21,
                     frame_count = 150,
                     animation_speed = 0.3,
-                    shift = {-1.9, -0.2}
+                    shift = {-1.9, -0.2},
                 },
                 {
                     filename = "__pyfusionenergygraphics__/graphics/entity/regolite-mine/regolite-mid.png",
@@ -85,7 +85,7 @@ ENTITY {
                     line_length = 21,
                     frame_count = 150,
                     animation_speed = 0.3,
-                    shift = {1.1, -0.2}
+                    shift = {1.1, -0.2},
                 },
                 {
                     filename = "__pyfusionenergygraphics__/graphics/entity/regolite-mine/regolite-right.png",
@@ -94,14 +94,14 @@ ENTITY {
                     line_length = 21,
                     frame_count = 150,
                     animation_speed = 0.3,
-                    shift = {3.324, -0.2}
-                }
-            }
+                    shift = {3.324, -0.2},
+                },
+            },
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyfusionenergygraphics__/sounds/regolite-mine.ogg", volume = 1.0},
         idle_sound = {filename = "__pyfusionenergygraphics__/sounds/regolite-mine.ogg", volume = 0.3},
-    }
+    },
 }

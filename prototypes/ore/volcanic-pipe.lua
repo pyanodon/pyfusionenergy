@@ -2,12 +2,12 @@
 data.raw.planet.nauvis.map_gen_settings.autoplace_controls["volcanic-pipe"] = {}
 data.raw.planet.nauvis.map_gen_settings.autoplace_settings.entity.settings["volcanic-pipe"] = {}
 
-data:extend {{
+data:extend{{
     type = "autoplace-control",
     name = "volcanic-pipe",
     richness = true,
     order = "r-vo",
-    category = "resource"
+    category = "resource",
 }}
 
 -- data:extend{{
@@ -15,19 +15,19 @@ data:extend {{
 --     name = "volcanic-pipe"
 -- }}
 
-data:extend {
+data:extend{
     {
         type = "noise-expression",
         name = "py_volcanic_pipe_starting_area",
         -- 0% chance of spawning in starting area (tier == 0)
         -- Using this is equivalent to has_starting_area_placement = false
-        expression = "clamp(var('tier_from_start'), 0, 1)"
+        expression = "clamp(var('tier_from_start'), 0, 1)",
     },
     {
         type = "noise-expression",
         name = "py_volcanic_pipe_desired_frequency",
         -- 1 in 48 chunks (each chunk is 64x64 tiles)
-        expression = "1 / (48 * 64^2)"
+        expression = "1 / (48 * 64^2)",
     },
     {
         -- We return the chance of spawning on any given tile here
@@ -36,17 +36,17 @@ data:extend {
         -- Our final chance, likely a very, very small decimal
         expression = [[
             py_volcanic_pipe_starting_area * py_volcanic_pipe_desired_frequency * var("control:volcanic-pipe:frequency")
-        ]]
+        ]],
     },
     {
         -- We return the richness here, which is just the quantity the resource tile yields
         type = "noise-expression",
         name = "py_volcanic_pipe_richness",
-        expression = "2^16 * var('distance') * var('control:volcanic-pipe:richness')"
-    }
+        expression = "2^16 * var('distance') * var('control:volcanic-pipe:richness')",
+    },
 }
 
-ENTITY {
+ENTITY{
     type = "resource",
     name = "volcanic-pipe",
     category = "volcanic-pipe",
@@ -61,8 +61,8 @@ ENTITY {
         -- mining_particle = "volcanic-pipe-particle",
         mining_time = 4,
         results = {
-            {type = "item", name = "kimberlite-rock", amount = 1}
-        }
+            {type = "item", name = "kimberlite-rock", amount = 1},
+        },
     },
     collision_box = {{-3.5, -3.5}, {3.5, 3.5}},
     selection_box = {{-1.5, -1.5}, {1.5, 1.5}},
@@ -82,7 +82,7 @@ ENTITY {
             width = 224,
             height = 224,
             frame_count = 1,
-            variation_count = 1
-        }
-    }
+            variation_count = 1,
+        },
+    },
 }

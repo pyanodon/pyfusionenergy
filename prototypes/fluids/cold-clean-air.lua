@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cold-clean-air",
     categories = {"carbonfilter"},
@@ -6,11 +6,11 @@ RECIPE {
     energy_required = 8,
     ingredients = {
         {type = "fluid", name = "cold-air",         amount = 100},
-        {type = "item",  name = "filtration-media", amount = 1}
+        {type = "item",  name = "filtration-media", amount = 1},
     },
     results = {
         {type = "fluid", name = "cold-clean-air", amount = 75},
-        {type = "fluid", name = "petroleum-gas",  amount = 3}
+        {type = "fluid", name = "petroleum-gas",  amount = 3},
     },
     main_product = "cold-clean-air",
 }
@@ -19,7 +19,7 @@ if mods.pyrawores then
     RECIPE("cold-clean-air"):replace_ingredient_unsafe("filtration-media", "biofilm")
 end
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "cold-clean-air",
     icon = "__pyfusionenergygraphics__/graphics/icons/cold-clean-air.png",
@@ -30,5 +30,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-fusion-gases",
-    order = "c"
+    order = "c",
 }

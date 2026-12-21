@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "secondary-crusher-mk04",
     energy_required = 1,
@@ -10,19 +10,19 @@ RECIPE {
         --{type = "item", name = 'nbfe-alloy', amount = 20}
     },
     results = {
-        {type = "item", name = "secondary-crusher-mk04", amount = 1}
-    }
+        {type = "item", name = "secondary-crusher-mk04", amount = 1},
+    },
 }
 
 if mods.pyrawores then
-    RECIPE("secondary-crusher-mk04"):add_ingredient_unsafe {type = "item", name = "nbti-alloy", amount = 10}:add_ingredient_unsafe {type = "item", name = "wall-shield", amount = 4}:add_ingredient_unsafe {type = "item", name = "control-unit", amount = 3}
+    RECIPE("secondary-crusher-mk04"):add_ingredient_unsafe{type = "item", name = "nbti-alloy", amount = 10}:add_ingredient_unsafe{type = "item", name = "wall-shield", amount = 4}:add_ingredient_unsafe{type = "item", name = "control-unit", amount = 3}
 end
 
 if mods.pyhightech then
-    RECIPE("secondary-crusher-mk04"):replace_ingredient_unsafe("control-unit", "intelligent-unit"):add_ingredient_unsafe {type = "item", name = "superconductor-servomechanims", amount = 6}:add_ingredient_unsafe {type = "item", name = "pi-josephson-junction", amount = 4}
+    RECIPE("secondary-crusher-mk04"):replace_ingredient_unsafe("control-unit", "intelligent-unit"):add_ingredient_unsafe{type = "item", name = "superconductor-servomechanims", amount = 6}:add_ingredient_unsafe{type = "item", name = "pi-josephson-junction", amount = 4}
 end
 
-ITEM {
+ITEM{
     type = "item",
     name = "secondary-crusher-mk04",
     icon = "__pyfusionenergygraphics__/graphics/icons/secondary-crusher-mk04.png",
@@ -31,10 +31,10 @@ ITEM {
     subgroup = "py-fusion-buildings-mk04",
     order = "b",
     place_result = "secondary-crusher-mk04",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "secondary-crusher-mk04",
     icon = "__pyfusionenergygraphics__/graphics/icons/secondary-crusher-mk04.png",
@@ -55,7 +55,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 0.06
+            pollution = 0.06,
         },
     },
     energy_usage = "1950kW",
@@ -69,7 +69,7 @@ ENTITY {
                     line_length = 16,
                     frame_count = 90,
                     animation_speed = 1,
-                    shift = {-1.657, -0.281}
+                    shift = {-1.657, -0.281},
                 },
                 {
                     filename = "__pyfusionenergygraphics__/graphics/entity/secondary-crusher/left-mask.png",
@@ -79,7 +79,7 @@ ENTITY {
                     frame_count = 90,
                     animation_speed = 1,
                     shift = {-1.657, -0.281},
-                    tint = {r = 1.0, g = 0.0, b = 1.0, a = 1.0}
+                    tint = {r = 1.0, g = 0.0, b = 1.0, a = 1.0},
                 },
                 {
                     filename = "__pyfusionenergygraphics__/graphics/entity/secondary-crusher/right.png",
@@ -88,7 +88,7 @@ ENTITY {
                     line_length = 16,
                     frame_count = 90,
                     animation_speed = 1,
-                    shift = {2.03, -0.281}
+                    shift = {2.03, -0.281},
                 },
                 {
                     filename = "__pyfusionenergygraphics__/graphics/entity/secondary-crusher/right-mask.png",
@@ -98,9 +98,9 @@ ENTITY {
                     frame_count = 90,
                     animation_speed = 1,
                     shift = {2.03, -0.281},
-                    tint = {r = 1.0, g = 0.0, b = 1.0, a = 1.0}
-                }
-            }
+                    tint = {r = 1.0, g = 0.0, b = 1.0, a = 1.0},
+                },
+            },
         },
     },
     impact_category = "metal-large",

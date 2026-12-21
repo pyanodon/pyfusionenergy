@@ -3,26 +3,26 @@ local pipe_left = {
         filename = "__pyfusionenergygraphics__/graphics/entity/centrifugal-pan/top-left.png",
         priority = "low",
         width = 320,
-        height = 336
+        height = 336,
     },
     south = {
         filename = "__pyfusionenergygraphics__/graphics/entity/centrifugal-pan/bottom-right.png",
         priority = "high",
         width = 320,
-        height = 336
+        height = 336,
     },
     east = {
         filename = "__pyfusionenergygraphics__/graphics/entity/centrifugal-pan/right-top.png",
         priority = "high",
         width = 320,
-        height = 336
+        height = 336,
     },
     west = {
         filename = "__pyfusionenergygraphics__/graphics/entity/centrifugal-pan/left-bottom.png",
         priority = "high",
         width = 320,
-        height = 336
-    }
+        height = 336,
+    },
 }
 
 local pipe_right = {
@@ -36,23 +36,23 @@ local pipe_right = {
         filename = "__pyfusionenergygraphics__/graphics/entity/centrifugal-pan/bottom-left.png",
         priority = "high",
         width = 320,
-        height = 336
+        height = 336,
     },
     east = {
         filename = "__pyfusionenergygraphics__/graphics/entity/centrifugal-pan/right-bottom.png",
         priority = "high",
         width = 320,
-        height = 336
+        height = 336,
     },
     west = {
         filename = "__pyfusionenergygraphics__/graphics/entity/centrifugal-pan/left-top.png",
         priority = "high",
         width = 320,
-        height = 336
-    }
+        height = 336,
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "centrifugal-pan-mk03",
     energy_required = 1,
@@ -60,22 +60,22 @@ RECIPE {
     ingredients = {
         {type = "item", name = "centrifugal-pan-mk02", amount = 1},
         {type = "item", name = "electric-engine-unit", amount = 4},
-        {type = "item", name = "processing-unit",      amount = 10}
+        {type = "item", name = "processing-unit",      amount = 10},
     },
     results = {
-        {type = "item", name = "centrifugal-pan-mk03", amount = 1}
+        {type = "item", name = "centrifugal-pan-mk03", amount = 1},
     },
 }
 
 if mods.pyrawores then
-    RECIPE("centrifugal-pan-mk03"):add_ingredient_unsafe {type = "item", name = "super-alloy", amount = 10}:add_ingredient_unsafe {type = "item", name = "sc-unit", amount = 2}
+    RECIPE("centrifugal-pan-mk03"):add_ingredient_unsafe{type = "item", name = "super-alloy", amount = 10}:add_ingredient_unsafe{type = "item", name = "sc-unit", amount = 2}
 end
 
 if mods.pyhightech then
-    RECIPE("centrifugal-pan-mk03"):add_ingredient_unsafe {type = "item", name = "paramagnetic-material", amount = 10}:add_ingredient_unsafe {type = "item", name = "superconductor", amount = 5}:add_ingredient_unsafe {type = "item", name = "crco-alloy", amount = 20}
+    RECIPE("centrifugal-pan-mk03"):add_ingredient_unsafe{type = "item", name = "paramagnetic-material", amount = 10}:add_ingredient_unsafe{type = "item", name = "superconductor", amount = 5}:add_ingredient_unsafe{type = "item", name = "crco-alloy", amount = 20}
 end
 
-ITEM {
+ITEM{
     type = "item",
     name = "centrifugal-pan-mk03",
     icon = "__pyfusionenergygraphics__/graphics/icons/centrifugal-pan-mk03.png",
@@ -84,10 +84,10 @@ ITEM {
     subgroup = "py-fusion-buildings-mk03",
     order = "d",
     place_result = "centrifugal-pan-mk03",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "centrifugal-pan-mk03",
     icon = "__pyfusionenergygraphics__/graphics/icons/centrifugal-pan-mk03.png",
@@ -109,7 +109,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 0.06
+            pollution = 0.06,
         },
     },
     energy_usage = "2000kW",
@@ -126,9 +126,9 @@ ENTITY {
                     line_length = 10,
                     width = 192,
                     height = 192,
-                    animation_speed = 0.4
-                }
-            }
+                    animation_speed = 0.4,
+                },
+            },
         },
         animation = {
             layers = {
@@ -137,7 +137,7 @@ ENTITY {
                     width = 320,
                     height = 328,
                     frame_count = 1,
-                    shift = {0.02, -0.10}
+                    shift = {0.02, -0.10},
                 },
                 {
                     filename = "__pyfusionenergygraphics__/graphics/entity/centrifugal-pan/off-mask.png",
@@ -145,9 +145,9 @@ ENTITY {
                     height = 328,
                     frame_count = 1,
                     shift = {0.02, -0.10},
-                    tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0}
-                }
-            }
+                    tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0},
+                },
+            },
         },
     },
     fluid_boxes_off_when_no_fluid_recipe = true,
@@ -157,28 +157,28 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-2", {2.5, 5.25}, {-1.5, -5.7}, {5.5, -2.5}, {-5.5, 2.4}, pipe_left),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {-2.5, -4.5}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "input", position = {-2.5, -4.5}, direction = defines.direction.north}},
         },
         {
             production_type = "output",
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
             pipe_picture = py.pipe_pictures("assembling-machine-2", {2.5, 5.25}, {-1.5, -5.7}, {5.5, -2.5}, {-5.5, 2.4}, pipe_left),
-            pipe_connections = {{flow_direction = "output", position = {2.5, 4.5}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "output", position = {2.5, 4.5}, direction = defines.direction.south}},
         },
         {
             production_type = "input",
             pipe_picture = py.pipe_pictures("assembling-machine-2", {-1.5, 5.25}, {2.5, -5.7}, {5.5, 2.5}, {-5.5, -2.5}, pipe_right),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {2.5, -4.5}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "input", position = {2.5, -4.5}, direction = defines.direction.north}},
         },
         {
             production_type = "output",
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
             pipe_picture = py.pipe_pictures("assembling-machine-2", {-1.5, 5.25}, {2.5, -5.7}, {5.5, 2.5}, {-5.5, -2.5}, pipe_right),
-            pipe_connections = {{flow_direction = "output", position = {-2.5, 4.5}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "output", position = {-2.5, 4.5}, direction = defines.direction.south}},
         },
     },
     impact_category = "metal-large",

@@ -3,11 +3,11 @@ local pipes = {
         filename = "__pyfusionenergygraphics__/graphics/entity/vacuum-pump/bottom.png",
         priority = "extra-high",
         width = 110,
-        height = 148
-    }
+        height = 148,
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "vacuum-pump-mk03",
     energy_required = 1,
@@ -19,18 +19,18 @@ RECIPE {
         {type = "item", name = "steel-plate",          amount = 10},
         {type = "item", name = "iron-gear-wheel",      amount = 30},
         {type = "item", name = "advanced-circuit",     amount = 10},
-        {type = "item", name = "boron-carbide",        amount = 10}
+        {type = "item", name = "boron-carbide",        amount = 10},
     },
     results = {
-        {type = "item", name = "vacuum-pump-mk03", amount = 1}
-    }
+        {type = "item", name = "vacuum-pump-mk03", amount = 1},
+    },
 }
 
 if mods.pyrawores then
-    RECIPE("vacuum-pump-mk03"):add_ingredient_unsafe {type = "item", name = "super-alloy", amount = 15}:add_ingredient_unsafe {type = "item", name = "sc-unit", amount = 4}
+    RECIPE("vacuum-pump-mk03"):add_ingredient_unsafe{type = "item", name = "super-alloy", amount = 15}:add_ingredient_unsafe{type = "item", name = "sc-unit", amount = 4}
 end
 
-ITEM {
+ITEM{
     type = "item",
     name = "vacuum-pump-mk03",
     icon = "__pyfusionenergygraphics__/graphics/icons/vacuum-pump-mk03.png",
@@ -39,10 +39,10 @@ ITEM {
     subgroup = "py-fusion-buildings-mk03",
     order = "c",
     place_result = "vacuum-pump-mk03",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "vacuum-pump-mk03",
     icon = "__pyfusionenergygraphics__/graphics/icons/vacuum-pump-mk03.png",
@@ -64,7 +64,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 0.06
+            pollution = 0.06,
         },
     },
     energy_usage = "6MW",
@@ -78,7 +78,7 @@ ENTITY {
                     frame_count = 20,
                     line_length = 5,
                     animation_speed = 1,
-                    shift = {0.187, -0.656}
+                    shift = {0.187, -0.656},
                 },
                 {
                     filename = "__pyfusionenergygraphics__/graphics/entity/vacuum-pump/vacuum-pump-mask.png",
@@ -88,9 +88,9 @@ ENTITY {
                     line_length = 5,
                     animation_speed = 1,
                     tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0},
-                    shift = {0.187, -0.656}
-                }
-            }
+                    shift = {0.187, -0.656},
+                },
+            },
         },
     },
     fluid_boxes_off_when_no_fluid_recipe = true,
@@ -102,8 +102,8 @@ ENTITY {
             volume = 2000,
             pipe_connections = {
                 {flow_direction = "input-output", position = {-1.0, -0}, direction = defines.direction.west},
-                {flow_direction = "input-output", position = {1.0, -0},  direction = defines.direction.east}
-            }
+                {flow_direction = "input-output", position = {1.0, -0},  direction = defines.direction.east},
+            },
         },
         {
             production_type = "output",
@@ -112,8 +112,8 @@ ENTITY {
             volume = 2000,
             pipe_connections = {
                 {flow_direction = "input-output", position = {0.0, 1.0},  direction = defines.direction.south},
-                {flow_direction = "input-output", position = {0.0, -1.0}, direction = defines.direction.north}
-            }
+                {flow_direction = "input-output", position = {0.0, -1.0}, direction = defines.direction.north},
+            },
         },
     },
     impact_category = "metal-large",

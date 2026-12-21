@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "sc-unit",
     icon = "__pyfusionenergygraphics__/graphics/technology/sc-unit.png",
@@ -8,32 +8,32 @@ TECHNOLOGY {
     effects = {
         {
             type = "unlock-recipe",
-            recipe = "sc-wire"
+            recipe = "sc-wire",
         },
         {
             type = "unlock-recipe",
-            recipe = "ferrite"
+            recipe = "ferrite",
         },
         {
             type = "unlock-recipe",
-            recipe = "coil-core"
+            recipe = "coil-core",
         },
         {
             type = "unlock-recipe",
-            recipe = "sc-coil"
+            recipe = "sc-coil",
         },
         {
             type = "unlock-recipe",
-            recipe = "magnetic-core"
+            recipe = "magnetic-core",
         },
         {
             type = "unlock-recipe",
-            recipe = "deposited-core"
+            recipe = "deposited-core",
         },
         {
             type = "unlock-recipe",
-            recipe = "sc-unit"
-        }
+            recipe = "sc-unit",
+        },
     },
     unit = {
         count = 100,
@@ -41,8 +41,8 @@ TECHNOLOGY {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
             {"chemical-science-pack",   1},
-            {"production-science-pack", 1}
+            {"production-science-pack", 1},
         },
-        time = 70
-    }
+        time = 70,
+    },
 }

@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "used-solvent",
     icon = "__pyfusionenergygraphics__/graphics/icons/used-solvent.png",
@@ -9,5 +9,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-fusion-fluids",
-    order = "q"
+    order = "q",
 }

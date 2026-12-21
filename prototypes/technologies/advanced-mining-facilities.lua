@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "advanced-mining-facilities",
     icon = "__pyfusionenergygraphics__/graphics/technology/advanced-mining-facilities.png",
@@ -8,27 +8,27 @@ TECHNOLOGY {
     effects = {
         {
             type = "unlock-recipe",
-            recipe = "thickener-mk01"
+            recipe = "thickener-mk01",
         },
         {
             type = "unlock-recipe",
-            recipe = "hydrocyclone-mk01"
+            recipe = "hydrocyclone-mk01",
         },
         {
             type = "unlock-recipe",
-            recipe = "industrial-solvent"
+            recipe = "industrial-solvent",
         },
         {
             type = "unlock-recipe",
-            recipe = "soda-ash"
+            recipe = "soda-ash",
         },
         {
             type = "unlock-recipe",
-            recipe = "automated-screener-mk01"
+            recipe = "automated-screener-mk01",
         },
         {
             type = "unlock-recipe",
-            recipe = "nmf-mk01"
+            recipe = "nmf-mk01",
         },
     },
     unit = {
@@ -36,8 +36,8 @@ TECHNOLOGY {
         ingredients = {
             {"automation-science-pack", 2},
             {"logistic-science-pack",   2},
-            {"chemical-science-pack",   1}
+            {"chemical-science-pack",   1},
         },
-        time = 70
-    }
+        time = 70,
+    },
 }

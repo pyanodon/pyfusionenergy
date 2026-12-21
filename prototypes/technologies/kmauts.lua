@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "kmauts",
     icon = "__pyfusionenergygraphics__/graphics/technology/kmauts.png",
@@ -8,16 +8,16 @@ TECHNOLOGY {
     effects = {
         {
             type = "unlock-recipe",
-            recipe = "kmauts-enclosure-mk01"
+            recipe = "kmauts-enclosure-mk01",
         },
         {
             type = "unlock-recipe",
-            recipe = "kmauts-ration"
+            recipe = "kmauts-ration",
         },
         {
             type = "unlock-recipe",
-            recipe = "serine"
-        }
+            recipe = "serine",
+        },
     },
     unit = {
         count = 40,
@@ -25,8 +25,8 @@ TECHNOLOGY {
             {"automation-science-pack", 3},
             {"logistic-science-pack",   2},
             {"chemical-science-pack",   2},
-            {"production-science-pack", 1}
+            {"production-science-pack", 1},
         },
-        time = 75
-    }
+        time = 75,
+    },
 }

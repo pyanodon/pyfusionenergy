@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "organic-vanadate",
     categories = {"mixer"},
@@ -7,20 +7,20 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "vanadates",            amount = 200},
         {type = "fluid", name = "oleochemicals",        amount = 200},
-        {type = "fluid", name = "vanadium-concentrate", amount = 100}
+        {type = "fluid", name = "vanadium-concentrate", amount = 100},
     },
     results = {
         {type = "fluid", name = "organic-vanadate",  amount = 20},
-        {type = "fluid", name = "vanadium-solution", amount = 100}
+        {type = "fluid", name = "vanadium-solution", amount = 100},
     },
     main_product = "organic-vanadate",
     icon = "__pyfusionenergygraphics__/graphics/icons/mixer-organic-vanadate.png",
     icon_size = 32,
     subgroup = "py-fusion-fluids",
-    order = "o"
+    order = "o",
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "organic-vanadate",
     icon = "__pyfusionenergygraphics__/graphics/icons/organic-vanadate.png",
@@ -31,5 +31,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-fusion-fluids",
-    order = "o"
+    order = "o",
 }

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "liquid-pure-air",
     categories = {"compressor"},
@@ -7,20 +7,20 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "cold-clean-air", amount = 5},
         {type = "fluid", name = "water",          amount = 100},
-        {type = "fluid", name = "gasoline",       amount = 5}
+        {type = "fluid", name = "gasoline",       amount = 5},
     },
     results = {
         {type = "fluid", name = "liquid-pure-air", amount = 5},
-        {type = "fluid", name = "steam",           amount = 100, temperature = 150, ignored_by_productivity = 100, ignored_by_stats = 100}
+        {type = "fluid", name = "steam",           amount = 100, temperature = 150, ignored_by_productivity = 100, ignored_by_stats = 100},
     },
     main_product = "liquid-pure-air",
     icon = "__pyfusionenergygraphics__/graphics/icons/compress-cold-air.png",
     icon_size = 32,
     subgroup = "py-fusion-gases",
-    order = "a"
+    order = "a",
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "liquid-pure-air",
     icon = "__pyfusionenergygraphics__/graphics/icons/liquid-pure-air.png",
@@ -31,5 +31,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-fusion-gases",
-    order = "c"
+    order = "c",
 }

@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "boron",
     icon = "__pyfusionenergygraphics__/graphics/technology/boron-mk01.png",
@@ -12,11 +12,11 @@ TECHNOLOGY {
         ingredients = {
             {"automation-science-pack", 1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "boron-mk02",
     icon = "__pyfusionenergygraphics__/graphics/technology/boron-mk02.png",
@@ -31,8 +31,8 @@ TECHNOLOGY {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
             {"chemical-science-pack",   1},
-            {"production-science-pack", 1}
+            {"production-science-pack", 1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }

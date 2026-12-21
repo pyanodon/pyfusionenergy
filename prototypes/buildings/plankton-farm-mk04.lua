@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "plankton-farm-mk04",
     energy_required = 0.5,
@@ -7,19 +7,19 @@ RECIPE {
         {type = "item", name = "plankton-farm-mk03", amount = 1},
     },
     results = {
-        {type = "item", name = "plankton-farm-mk04", amount = 1}
-    }
+        {type = "item", name = "plankton-farm-mk04", amount = 1},
+    },
 }
 
 if mods.pyrawores then
-    RECIPE("plankton-farm-mk04"):add_ingredient_unsafe {type = "item", name = "wall-shield", amount = 5}:add_ingredient_unsafe {type = "item", name = "science-coating", amount = 2}:add_ingredient_unsafe {type = "item", name = "control-unit", amount = 5}
+    RECIPE("plankton-farm-mk04"):add_ingredient_unsafe{type = "item", name = "wall-shield", amount = 5}:add_ingredient_unsafe{type = "item", name = "science-coating", amount = 2}:add_ingredient_unsafe{type = "item", name = "control-unit", amount = 5}
 end
 
 if mods.pyhightech then
-    RECIPE("plankton-farm-mk04"):replace_ingredient_unsafe("control-unit", "intelligent-unit"):add_ingredient_unsafe {type = "item", name = "superconductor-servomechanims", amount = 5}:add_ingredient_unsafe {type = "item", name = "harmonic-absorber", amount = 10}
+    RECIPE("plankton-farm-mk04"):replace_ingredient_unsafe("control-unit", "intelligent-unit"):add_ingredient_unsafe{type = "item", name = "superconductor-servomechanims", amount = 5}:add_ingredient_unsafe{type = "item", name = "harmonic-absorber", amount = 10}
 end
 
-ITEM {
+ITEM{
     type = "item",
     name = "plankton-farm-mk04",
     icon = "__pyfusionenergygraphics__/graphics/icons/plankton-farm-mk04.png",
@@ -28,10 +28,10 @@ ITEM {
     subgroup = "py-fusion-buildings-miners",
     order = "b",
     place_result = "plankton-farm-mk04",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "plankton-farm-mk04",
     icon = "__pyfusionenergygraphics__/graphics/icons/plankton-farm-mk04.png",
@@ -53,7 +53,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = -35
+            pollution = -35,
         },
     },
     energy_usage = "950kW",
@@ -67,7 +67,7 @@ ENTITY {
                     line_length = 16,
                     frame_count = 126,
                     animation_speed = 0.4,
-                    shift = {-1.54, -0.3}
+                    shift = {-1.54, -0.3},
                 },
                 {
                     filename = "__pyfusionenergygraphics__/graphics/entity/plankton-farm/left-mask.png",
@@ -77,7 +77,7 @@ ENTITY {
                     frame_count = 126,
                     animation_speed = 0.4,
                     shift = {-1.54, -0.3},
-                    tint = {r = 1.0, g = 0.0, b = 1.0, a = 1.0}
+                    tint = {r = 1.0, g = 0.0, b = 1.0, a = 1.0},
                 },
                 {
                     filename = "__pyfusionenergygraphics__/graphics/entity/plankton-farm/right.png",
@@ -86,7 +86,7 @@ ENTITY {
                     line_length = 16,
                     frame_count = 126,
                     animation_speed = 0.4,
-                    shift = {2.22, -0.3}
+                    shift = {2.22, -0.3},
                 },
                 {
                     filename = "__pyfusionenergygraphics__/graphics/entity/plankton-farm/right-mask.png",
@@ -96,9 +96,9 @@ ENTITY {
                     frame_count = 126,
                     animation_speed = 0.4,
                     shift = {2.22, -0.3},
-                    tint = {r = 1.0, g = 0.0, b = 1.0, a = 1.0}
-                }
-            }
+                    tint = {r = 1.0, g = 0.0, b = 1.0, a = 1.0},
+                },
+            },
         },
     },
     fluid_boxes_off_when_no_fluid_recipe = true,
@@ -109,8 +109,8 @@ ENTITY {
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
             pipe_connections = {
-                {flow_direction = "output", position = {0.0, 3.0}, direction = defines.direction.south}
-            }
+                {flow_direction = "output", position = {0.0, 3.0}, direction = defines.direction.south},
+            },
         },
         {
             production_type = "input",
@@ -118,8 +118,8 @@ ENTITY {
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
             pipe_connections = {
-                {flow_direction = "input", position = {1.0, -3.0}, direction = defines.direction.north}
-            }
+                {flow_direction = "input", position = {1.0, -3.0}, direction = defines.direction.north},
+            },
         },
         {
             production_type = "input",
@@ -127,8 +127,8 @@ ENTITY {
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
             pipe_connections = {
-                {flow_direction = "input", position = {-1.0, -3.0}, direction = defines.direction.north}
-            }
+                {flow_direction = "input", position = {-1.0, -3.0}, direction = defines.direction.north},
+            },
         },
     },
     impact_category = "metal-large",

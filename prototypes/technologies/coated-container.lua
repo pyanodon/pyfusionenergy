@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "coated-container",
     icon = "__pyfusionenergygraphics__/graphics/technology/coated-container.png",
@@ -7,15 +7,15 @@ TECHNOLOGY {
     effects = {
         {
             type = "unlock-recipe",
-            recipe = "lead-container"
+            recipe = "lead-container",
         },
         {
             type = "unlock-recipe",
-            recipe = "science-coating"
+            recipe = "science-coating",
         },
         {
             type = "unlock-recipe",
-            recipe = "coated-container"
+            recipe = "coated-container",
         },
     },
     unit = {
@@ -25,6 +25,6 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"chemical-science-pack",   1},
         },
-        time = 50
-    }
+        time = 50,
+    },
 }

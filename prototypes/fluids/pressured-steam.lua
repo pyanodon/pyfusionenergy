@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "pressured-steam",
     icon = "__pyfusionenergygraphics__/graphics/icons/pressured-steam.png",
@@ -11,5 +11,5 @@ FLUID {
     gas_temperature = 15,
     subgroup = "py-fusion-fluids",
     order = "c",
-    auto_barrel = false
+    auto_barrel = false,
 }

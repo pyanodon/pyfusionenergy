@@ -1,18 +1,18 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pressured-vpulp",
     categories = {"vacuum"},
     enabled = false,
     energy_required = 2,
     ingredients = {
-        {type = "fluid", name = "vpulp3", amount = 200}
+        {type = "fluid", name = "vpulp3", amount = 200},
     },
     results = {
-        {type = "fluid", name = "pressured-vpulp", amount = 200}
-    }
+        {type = "fluid", name = "pressured-vpulp", amount = 200},
+    },
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "pressured-vpulp",
     icon = "__pyfusionenergygraphics__/graphics/icons/pressured-vpulp.png",
@@ -23,5 +23,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-fusion-fluids",
-    order = "m"
+    order = "m",
 }

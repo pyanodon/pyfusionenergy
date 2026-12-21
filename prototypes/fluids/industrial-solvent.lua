@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "industrial-solvent",
     categories = {"mixer"},
@@ -7,14 +7,14 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "organic-solvent", amount = 200},
         {type = "fluid", name = "soda-ash",        amount = 200},
-        {type = "fluid", name = "syngas",          amount = 200}
+        {type = "fluid", name = "syngas",          amount = 200},
     },
     results = {
-        {type = "fluid", name = "industrial-solvent", amount = 100}
-    }
+        {type = "fluid", name = "industrial-solvent", amount = 100},
+    },
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "industrial-solvent",
     icon = "__pyfusionenergygraphics__/graphics/icons/industrial-solvent.png",
@@ -25,5 +25,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-fusion-fluids",
-    order = "r"
+    order = "r",
 }

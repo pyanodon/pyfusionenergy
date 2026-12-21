@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "super-alloy",
     icon = "__pyfusionenergygraphics__/graphics/technology/super-alloy.png",
@@ -8,8 +8,8 @@ TECHNOLOGY {
     effects = {
         {
             type = "unlock-recipe",
-            recipe = "super-alloy"
-        }
+            recipe = "super-alloy",
+        },
     },
     unit = {
         count = 40,
@@ -17,8 +17,8 @@ TECHNOLOGY {
             {"automation-science-pack", 3},
             {"logistic-science-pack",   2},
             {"chemical-science-pack",   2},
-            {"production-science-pack", 1}
+            {"production-science-pack", 1},
         },
-        time = 75
-    }
+        time = 75,
+    },
 }

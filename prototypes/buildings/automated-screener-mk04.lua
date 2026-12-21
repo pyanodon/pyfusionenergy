@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "automated-screener-mk04",
     energy_required = 1,
@@ -10,19 +10,19 @@ RECIPE {
         --{type = "item", name = 'nbfe-alloy', amount = 20}
     },
     results = {
-        {type = "item", name = "automated-screener-mk04", amount = 1}
-    }
+        {type = "item", name = "automated-screener-mk04", amount = 1},
+    },
 }
 
 if mods.pyrawores then
-    RECIPE("automated-screener-mk04"):add_ingredient_unsafe {type = "item", name = "wall-shield", amount = 5}:add_ingredient_unsafe {type = "item", name = "science-coating", amount = 2}:add_ingredient_unsafe {type = "item", name = "control-unit", amount = 5}
+    RECIPE("automated-screener-mk04"):add_ingredient_unsafe{type = "item", name = "wall-shield", amount = 5}:add_ingredient_unsafe{type = "item", name = "science-coating", amount = 2}:add_ingredient_unsafe{type = "item", name = "control-unit", amount = 5}
 end
 
 if mods.pyhightech then
-    RECIPE("automated-screener-mk04"):replace_ingredient_unsafe("control-unit", "intelligent-unit"):add_ingredient_unsafe {type = "item", name = "superconductor-servomechanims", amount = 5}:add_ingredient_unsafe {type = "item", name = "parametric-oscilator", amount = 2}
+    RECIPE("automated-screener-mk04"):replace_ingredient_unsafe("control-unit", "intelligent-unit"):add_ingredient_unsafe{type = "item", name = "superconductor-servomechanims", amount = 5}:add_ingredient_unsafe{type = "item", name = "parametric-oscilator", amount = 2}
 end
 
-ITEM {
+ITEM{
     type = "item",
     name = "automated-screener-mk04",
     icon = "__pyfusionenergygraphics__/graphics/icons/automated-screener-mk04.png",
@@ -31,10 +31,10 @@ ITEM {
     subgroup = "py-fusion-buildings-mk04",
     order = "d",
     place_result = "automated-screener-mk04",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "automated-screener-mk04",
     icon = "__pyfusionenergygraphics__/graphics/icons/automated-screener-mk04.png",
@@ -55,7 +55,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 0.06
+            pollution = 0.06,
         },
     },
     energy_usage = "1800kW",
@@ -69,7 +69,7 @@ ENTITY {
                     line_length = 21,
                     frame_count = 150,
                     animation_speed = 0.4,
-                    shift = {-2.032, -0.5}
+                    shift = {-2.032, -0.5},
                 },
                 {
                     filename = "__pyfusionenergygraphics__/graphics/entity/automated-screener/left-mask.png",
@@ -79,7 +79,7 @@ ENTITY {
                     frame_count = 150,
                     animation_speed = 0.4,
                     shift = {-2.032, -0.5},
-                    tint = {r = 1.0, g = 0.0, b = 1.0, a = 1.0}
+                    tint = {r = 1.0, g = 0.0, b = 1.0, a = 1.0},
                 },
                 {
                     filename = "__pyfusionenergygraphics__/graphics/entity/automated-screener/mid.png",
@@ -88,7 +88,7 @@ ENTITY {
                     line_length = 21,
                     frame_count = 150,
                     animation_speed = 0.4,
-                    shift = {0.968, -0.5}
+                    shift = {0.968, -0.5},
                 },
                 {
                     filename = "__pyfusionenergygraphics__/graphics/entity/automated-screener/mid-mask.png",
@@ -98,7 +98,7 @@ ENTITY {
                     frame_count = 150,
                     animation_speed = 0.4,
                     shift = {0.968, -0.5},
-                    tint = {r = 1.0, g = 0.0, b = 1.0, a = 1.0}
+                    tint = {r = 1.0, g = 0.0, b = 1.0, a = 1.0},
                 },
                 {
                     filename = "__pyfusionenergygraphics__/graphics/entity/automated-screener/right.png",
@@ -107,7 +107,7 @@ ENTITY {
                     line_length = 21,
                     frame_count = 150,
                     animation_speed = 0.4,
-                    shift = {3.032, -0.5}
+                    shift = {3.032, -0.5},
                 },
                 {
                     filename = "__pyfusionenergygraphics__/graphics/entity/automated-screener/right-mask.png",
@@ -117,9 +117,9 @@ ENTITY {
                     frame_count = 150,
                     animation_speed = 0.4,
                     shift = {3.032, -0.5},
-                    tint = {r = 1.0, g = 0.0, b = 1.0, a = 1.0}
-                }
-            }
+                    tint = {r = 1.0, g = 0.0, b = 1.0, a = 1.0},
+                },
+            },
         },
     },
     impact_category = "metal-large",

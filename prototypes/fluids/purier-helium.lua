@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "purier-helium",
     categories = {"compressor"},
@@ -7,16 +7,16 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "helium-rich-gas", amount = 3},
         {type = "fluid", name = "water",           amount = 100},
-        {type = "fluid", name = "gasoline",        amount = 5}
+        {type = "fluid", name = "gasoline",        amount = 5},
     },
     results = {
         {type = "fluid", name = "steam",         amount = 100, temperature = 150, ignored_by_productivity = 100, ignored_by_stats = 100},
-        {type = "fluid", name = "purier-helium", amount = 2}
+        {type = "fluid", name = "purier-helium", amount = 2},
     },
-    main_product = "purier-helium"
+    main_product = "purier-helium",
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "purier-helium",
     icon = "__pyfusionenergygraphics__/graphics/icons/purier-helium.png",
@@ -27,5 +27,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-fusion-fluids",
-    order = "d"
+    order = "d",
 }

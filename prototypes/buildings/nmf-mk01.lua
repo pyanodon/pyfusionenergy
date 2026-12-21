@@ -3,11 +3,11 @@ local pipes = {
         filename = "__pyfusionenergygraphics__/graphics/entity/nmf/bottom.png",
         priority = "extra-high",
         width = 232,
-        height = 245
-    }
+        height = 245,
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nmf-mk01",
     energy_required = 0.5,
@@ -18,19 +18,19 @@ RECIPE {
         {type = "item", name = "fast-transport-belt", amount = 35},
         {type = "item", name = "advanced-circuit",    amount = 40},
         {type = "item", name = "steel-plate",         amount = 50},
-        {type = "item", name = "niobium-pipe",        amount = 15} --pyindustry niobium-pipe
+        {type = "item", name = "niobium-pipe",        amount = 15}, --pyindustry niobium-pipe
         --add glass
     },
     results = {
-        {type = "item", name = "nmf-mk01", amount = 1}
-    }
+        {type = "item", name = "nmf-mk01", amount = 1},
+    },
 }
 
 if mods.pyrawores then
-    RECIPE("nmf-mk01"):add_ingredient_unsafe {type = "item", name = "glass", amount = 50}:replace_ingredient_unsafe("fast-transport-belt", "transport-belt"):replace_ingredient("advanced-circuit", "electronic-circuit")
+    RECIPE("nmf-mk01"):add_ingredient_unsafe{type = "item", name = "glass", amount = 50}:replace_ingredient_unsafe("fast-transport-belt", "transport-belt"):replace_ingredient("advanced-circuit", "electronic-circuit")
 end
 
-ITEM {
+ITEM{
     type = "item",
     name = "nmf-mk01",
     icon = "__pyfusionenergygraphics__/graphics/icons/nmf-mk01.png",
@@ -39,10 +39,10 @@ ITEM {
     subgroup = "py-fusion-buildings-mk01",
     order = "b",
     place_result = "nmf-mk01",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "nmf-mk01",
     icon = "__pyfusionenergygraphics__/graphics/icons/nmf-mk01.png",
@@ -64,7 +64,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 0.06
+            pollution = 0.06,
         },
     },
     energy_usage = "500kW",
@@ -78,7 +78,7 @@ ENTITY {
                     line_length = 15,
                     frame_count = 80,
                     animation_speed = 0.8,
-                    shift = {-1.5, -0.0}
+                    shift = {-1.5, -0.0},
                 }, {
                 filename = "__pyfusionenergygraphics__/graphics/entity/nmf/left-mask.png",
                 width = 128,
@@ -87,7 +87,7 @@ ENTITY {
                 frame_count = 80,
                 animation_speed = 0.8,
                 shift = {-1.5, -0.0},
-                tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
+                tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
             },
                 {
                     filename = "__pyfusionenergygraphics__/graphics/entity/nmf/right.png",
@@ -96,7 +96,7 @@ ENTITY {
                     line_length = 15,
                     frame_count = 80,
                     animation_speed = 0.8,
-                    shift = {2.1, -0.0}
+                    shift = {2.1, -0.0},
                 },
                 {
                     filename = "__pyfusionenergygraphics__/graphics/entity/nmf/right-mask.png",
@@ -106,9 +106,9 @@ ENTITY {
                     frame_count = 80,
                     animation_speed = 0.8,
                     shift = {2.1, -0.0},
-                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0}
-                }
-            }
+                    tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
+                },
+            },
         },
     },
     fluid_boxes_off_when_no_fluid_recipe = true,
@@ -119,28 +119,28 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.103, -4.05}, nil, nil, pipes),
             pipe_covers = py.pipe_covers(false, true, false, false),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {0.0, 3.0}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "input", position = {0.0, 3.0}, direction = defines.direction.south}},
         },
         {
             production_type = "input",
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.103, -4.05}, nil, nil, pipes),
             pipe_covers = py.pipe_covers(false, true, false, false),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {-3.0, 0.0}, direction = defines.direction.west}}
+            pipe_connections = {{flow_direction = "input", position = {-3.0, 0.0}, direction = defines.direction.west}},
         },
         {
             production_type = "output",
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.103, -4.05}, nil, nil, pipes),
             pipe_covers = py.pipe_covers(false, true, false, false),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {0.0, -3.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "output", position = {0.0, -3.0}, direction = defines.direction.north}},
         },
         {
             production_type = "output",
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {0.103, -4.05}, nil, nil, pipes),
             pipe_covers = py.pipe_covers(false, true, false, false),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {3.0, 0.0}, direction = defines.direction.east}}
+            pipe_connections = {{flow_direction = "output", position = {3.0, 0.0}, direction = defines.direction.east}},
         },
     },
     impact_category = "metal-large",

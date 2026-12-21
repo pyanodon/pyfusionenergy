@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "diamond-concentrate",
     categories = {"pan"},
@@ -6,21 +6,21 @@ RECIPE {
     energy_required = 15,
     ingredients = {
         {type = "fluid", name = "diamond-tailings", amount = 100},
-        {type = "fluid", name = "soda-ash",         amount = 100}
+        {type = "fluid", name = "soda-ash",         amount = 100},
     },
     results = {
         {type = "fluid", name = "diamond-concentrate", amount = 150},
         {type = "item",  name = "diamond-reject",      amount = 15},
-        {type = "fluid", name = "muddy-sludge",   amount = 200}
+        {type = "fluid", name = "muddy-sludge",        amount = 200},
     },
     main_product = "diamond-concentrate",
     icon = "__pyfusionenergygraphics__/graphics/icons/pan-diamond-concentrate.png",
     icon_size = 32,
     subgroup = "py-fusion-fluids",
-    order = "j"
+    order = "j",
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "diamond-concentrate",
     icon = "__pyfusionenergygraphics__/graphics/icons/diamond-concentrate.png",
@@ -31,5 +31,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-fusion-fluids",
-    order = "i"
+    order = "i",
 }
