@@ -8,7 +8,7 @@ circuit_connector_definitions["diamond-mine"] = circuit_connector_definitions.cr
             {variation = 2, main_offset = util.by_pixel(60, 65), shadow_offset = {2.1, 2.8}, show_shadow = false},
             {variation = 2, main_offset = util.by_pixel(60, 65), shadow_offset = {2.1, 2.8}, show_shadow = false},
             {variation = 2, main_offset = util.by_pixel(60, 65), shadow_offset = {2.1, 2.8}, show_shadow = false},
-            {variation = 2, main_offset = util.by_pixel(60, 65), shadow_offset = {2.1, 2.8}, show_shadow = false}
+            {variation = 2, main_offset = util.by_pixel(60, 65), shadow_offset = {2.1, 2.8}, show_shadow = false},
         }
     )
 
@@ -19,7 +19,7 @@ circuit_connector_definitions["molybdenum-mine"] = circuit_connector_definitions
             {variation = 26, main_offset = util.by_pixel(72, -35), shadow_offset = {2.55, 2.55}, show_shadow = true},
             {variation = 26, main_offset = util.by_pixel(72, -35), shadow_offset = {2.55, 2.55}, show_shadow = true},
             {variation = 26, main_offset = util.by_pixel(72, -35), shadow_offset = {2.55, 2.55}, show_shadow = true},
-            {variation = 26, main_offset = util.by_pixel(72, -35), shadow_offset = {2.55, 2.55}, show_shadow = true}
+            {variation = 26, main_offset = util.by_pixel(72, -35), shadow_offset = {2.55, 2.55}, show_shadow = true},
         }
     )
 
@@ -30,7 +30,7 @@ circuit_connector_definitions["regolite-mine"] = circuit_connector_definitions.c
             {variation = 2, main_offset = util.by_pixel(-85, 82), shadow_offset = {-2.6, 2.8}, show_shadow = false},
             {variation = 2, main_offset = util.by_pixel(-85, 82), shadow_offset = {-2.6, 2.8}, show_shadow = false},
             {variation = 2, main_offset = util.by_pixel(-85, 82), shadow_offset = {-2.6, 2.8}, show_shadow = false},
-            {variation = 2, main_offset = util.by_pixel(-85, 82), shadow_offset = {-2.6, 2.8}, show_shadow = false}
+            {variation = 2, main_offset = util.by_pixel(-85, 82), shadow_offset = {-2.6, 2.8}, show_shadow = false},
         }
     )
 

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "soda-ash",
     categories = {"agitator"},
@@ -7,19 +7,19 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "water",        amount = 250},
         {type = "item",  name = "ash",          amount = 50},
-        {type = "fluid", name = "water-saline", amount = 250}
+        {type = "fluid", name = "water-saline", amount = 250},
     },
     results = {
-        {type = "fluid", name = "soda-ash", amount = 200}
+        {type = "fluid", name = "soda-ash", amount = 200},
     },
     main_product = "soda-ash",
     icon = "__pyfusionenergygraphics__/graphics/icons/agitation-soda-ash.png",
     icon_size = 32,
     subgroup = "py-fusion-fluids",
-    order = "s"
+    order = "s",
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "soda-ash",
     icon = "__pyfusionenergygraphics__/graphics/icons/soda-ash.png",
@@ -30,5 +30,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-fusion-fluids",
-    order = "s"
+    order = "s",
 }

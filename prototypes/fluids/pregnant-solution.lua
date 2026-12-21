@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pregnant-solution",
     categories = {"hydrocyclone"},
@@ -6,19 +6,19 @@ RECIPE {
     energy_required = 10,
     ingredients = {
         {type = "fluid", name = "acid-strip-solution", amount = 150},
-        {type = "fluid", name = "organic-vanadate",    amount = 40}
+        {type = "fluid", name = "organic-vanadate",    amount = 40},
     },
     results = {
-        {type = "fluid", name = "pregnant-solution", amount = 300}
+        {type = "fluid", name = "pregnant-solution", amount = 300},
     },
     main_product = "pregnant-solution",
     icon = "__pyfusionenergygraphics__/graphics/icons/pregnant-solution-hydrocyclone.png",
     icon_size = 32,
     subgroup = "py-fusion-fluids",
-    order = "s"
+    order = "s",
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "pregnant-solution",
     icon = "__pyfusionenergygraphics__/graphics/icons/pregnant-solution.png",
@@ -29,5 +29,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-fusion-fluids",
-    order = "s"
+    order = "s",
 }

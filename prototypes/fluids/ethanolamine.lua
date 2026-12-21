@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ethanolamine",
     categories = {"bio-reactor"},
@@ -6,14 +6,14 @@ RECIPE {
     energy_required = 15,
     ingredients = {
         {type = "fluid", name = "bacteria-1",      amount = 100},
-        {type = "item",  name = "methyl-acrylate", amount = 10}
+        {type = "item",  name = "methyl-acrylate", amount = 10},
     },
     results = {
-        {type = "fluid", name = "ethanolamine", amount = 200}
-    }
+        {type = "fluid", name = "ethanolamine", amount = 200},
+    },
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "ethanolamine",
     icon = "__pyfusionenergygraphics__/graphics/icons/ethanolamine.png",
@@ -24,5 +24,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-fusion-fluids",
-    order = "d"
+    order = "d",
 }

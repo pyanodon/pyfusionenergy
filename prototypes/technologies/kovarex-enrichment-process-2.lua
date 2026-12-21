@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "kovarex-enrichment-process-2",
     icon_size = 256,
@@ -11,10 +11,10 @@ TECHNOLOGY {
             {"logistic-science-pack",   4},
             {"chemical-science-pack",   2},
             {"military-science-pack",   2},
-            {"production-science-pack", 1}
+            {"production-science-pack", 1},
         },
         time = 30,
-        count = 1500
+        count = 1500,
     },
-    order = "e-p-b-d"
+    order = "e-p-b-d",
 }

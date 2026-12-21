@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "acid-strip-solution",
     categories = {"methanol"},
@@ -7,14 +7,14 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "water",         amount = 200},
         {type = "fluid", name = "sulfuric-acid", amount = 100},
-        {type = "fluid", name = "methanol",      amount = 200}
+        {type = "fluid", name = "methanol",      amount = 200},
     },
     results = {
-        {type = "fluid", name = "acid-strip-solution", amount = 300}
-    }
+        {type = "fluid", name = "acid-strip-solution", amount = 300},
+    },
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "acid-strip-solution",
     icon = "__pyfusionenergygraphics__/graphics/icons/acid-strip-solution.png",
@@ -25,5 +25,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-fusion-fluids",
-    order = "i"
+    order = "i",
 }

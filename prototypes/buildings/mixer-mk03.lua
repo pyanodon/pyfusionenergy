@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mixer-mk03",
     energy_required = 1,
@@ -6,14 +6,14 @@ RECIPE {
     ingredients = {
         {type = "item", name = "mixer-mk02",           amount = 1},
         {type = "item", name = "electric-engine-unit", amount = 10},
-        {type = "item", name = "processing-unit",      amount = 10}
+        {type = "item", name = "processing-unit",      amount = 10},
     },
     results = {
-        {type = "item", name = "mixer-mk03", amount = 1}
-    }
+        {type = "item", name = "mixer-mk03", amount = 1},
+    },
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "mixer-mk03",
     icon = "__pyfusionenergygraphics__/graphics/icons/mixer-mk03.png",
@@ -22,10 +22,10 @@ ITEM {
     subgroup = "py-fusion-buildings-mk03",
     order = "g",
     place_result = "mixer-mk03",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "mixer-mk03",
     icon = "__pyfusionenergygraphics__/graphics/icons/mixer-mk03.png",
@@ -47,7 +47,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 0.06
+            pollution = 0.06,
         },
     },
     energy_usage = "1450kW",
@@ -61,7 +61,7 @@ ENTITY {
                     frame_count = 64,
                     line_length = 8,
                     animation_speed = 0.4,
-                    shift = {0.312, -0.156}
+                    shift = {0.312, -0.156},
                 },
                 {
                     filename = "__pyfusionenergygraphics__/graphics/entity/mixer/mixer-mask.png",
@@ -71,9 +71,9 @@ ENTITY {
                     line_length = 8,
                     animation_speed = 0.4,
                     shift = {0.312, -0.156},
-                    tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0}
-                }
-            }
+                    tint = {r = 0.223, g = 0.490, b = 0.858, a = 1.0},
+                },
+            },
         },
     },
     fluid_boxes_off_when_no_fluid_recipe = true,
@@ -84,7 +84,7 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {-0.0, -0.95}, nil, nil),
             pipe_covers = py.pipe_covers(true, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {-2.0, -3.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "output", position = {-2.0, -3.0}, direction = defines.direction.north}},
         },
         --North2
         {
@@ -92,7 +92,7 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {-0.0, -0.95}, nil, nil),
             pipe_covers = py.pipe_covers(true, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {2.0, -3.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "output", position = {2.0, -3.0}, direction = defines.direction.north}},
         },
         --North3
         {
@@ -100,7 +100,7 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {-0.0, -0.95}, nil, nil),
             pipe_covers = py.pipe_covers(true, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {0.0, -3.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "output", position = {0.0, -3.0}, direction = defines.direction.north}},
         },
         --South
         {
@@ -108,7 +108,7 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {-0.00, -0.95}, nil, nil),
             pipe_covers = py.pipe_covers(true, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {-2.0, 3.0}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "input", position = {-2.0, 3.0}, direction = defines.direction.south}},
         },
         --South2
         {
@@ -116,7 +116,7 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {-0.00, -0.95}, nil, nil),
             pipe_covers = py.pipe_covers(true, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {0.0, 3.0}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "input", position = {0.0, 3.0}, direction = defines.direction.south}},
         },
         --South3
         {
@@ -124,7 +124,7 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {-0.00, -0.95}, nil, nil),
             pipe_covers = py.pipe_covers(true, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {2.0, 3.0}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "input", position = {2.0, 3.0}, direction = defines.direction.south}},
         },
     },
     impact_category = "metal-large",

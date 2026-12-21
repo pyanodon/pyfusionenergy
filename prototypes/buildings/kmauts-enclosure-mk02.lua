@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kmauts-enclosure-mk02",
     energy_required = 1,
@@ -8,14 +8,14 @@ RECIPE {
         --{type = "item", name = 'duralumin', amount = 15},
         --{type = "item", name = 'lead-plate', amount = 10},
         {type = "item", name = "nexelit-plate",         amount = 15},
-        {type = "item", name = "advanced-circuit",      amount = 10}
+        {type = "item", name = "advanced-circuit",      amount = 10},
     },
     results = {
-        {type = "item", name = "kmauts-enclosure-mk02", amount = 1}
-    }
+        {type = "item", name = "kmauts-enclosure-mk02", amount = 1},
+    },
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "kmauts-enclosure-mk02",
     icon = "__pyfusionenergygraphics__/graphics/icons/kmauts-enclosure-mk02.png",
@@ -24,10 +24,10 @@ ITEM {
     subgroup = "py-fusion-buildings-mk02",
     order = "d",
     place_result = "kmauts-enclosure-mk02",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "kmauts-enclosure-mk02",
     icon = "__pyfusionenergygraphics__/graphics/icons/kmauts-enclosure-mk02.png",
@@ -48,7 +48,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 3
+            pollution = 3,
         },
     },
     energy_usage = "700kW",
@@ -67,8 +67,8 @@ ENTITY {
                     height = 80,
                     line_length = 32,
                     animation_speed = 0.3,
-                    priority = "medium"
-                }
+                    priority = "medium",
+                },
             },
             --UNDER TREE
             {
@@ -83,8 +83,8 @@ ENTITY {
                     height = 45,
                     line_length = 31,
                     animation_speed = 0.3,
-                    priority = "medium"
-                }
+                    priority = "medium",
+                },
             },
             --PASTA2
             {
@@ -99,8 +99,8 @@ ENTITY {
                     height = 96,
                     line_length = 32,
                     animation_speed = 0.3,
-                    priority = "medium"
-                }
+                    priority = "medium",
+                },
             },
             --SENTA
             {
@@ -115,8 +115,8 @@ ENTITY {
                     height = 96,
                     line_length = 32,
                     animation_speed = 0.3,
-                    priority = "medium"
-                }
+                    priority = "medium",
+                },
             },
             --PUP
             {
@@ -131,8 +131,8 @@ ENTITY {
                     height = 64,
                     line_length = 32,
                     animation_speed = 0.3,
-                    priority = "medium"
-                }
+                    priority = "medium",
+                },
             },
             --TOP
             {
@@ -147,8 +147,8 @@ ENTITY {
                     height = 86,
                     line_length = 27,
                     animation_speed = 0.3,
-                    priority = "medium"
-                }
+                    priority = "medium",
+                },
             },
             --BOT
             {
@@ -163,8 +163,8 @@ ENTITY {
                     height = 64,
                     line_length = 32,
                     animation_speed = 0.3,
-                    priority = "medium"
-                }
+                    priority = "medium",
+                },
             },
             --TREE
             {
@@ -177,9 +177,9 @@ ENTITY {
                     frame_count = 1,
                     width = 338,
                     height = 357,
-                    priority = "extra-high"
-                }
-            }
+                    priority = "extra-high",
+                },
+            },
         },
         animation = {
             layers = {
@@ -190,7 +190,7 @@ ENTITY {
                     height = 357,
                     frame_count = 1,
                     shift = {0.248, -0.591},
-                    priority = "low"
+                    priority = "low",
                 },
                 --WALLS
                 {
@@ -199,7 +199,7 @@ ENTITY {
                     height = 357,
                     frame_count = 1,
                     shift = {0.248, -0.591},
-                    priority = "low"
+                    priority = "low",
                 },
                 {
                     filename = "__pyfusionenergygraphics__/graphics/entity/kmauts-enclosure/layer-2-mask.png",
@@ -208,7 +208,7 @@ ENTITY {
                     frame_count = 1,
                     shift = {0.248, -0.591},
                     priority = "low",
-                    tint = {r = 1.0, g = 0.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 0.0, b = 0.0, a = 1.0},
                 },
                 --TREE
                 {
@@ -217,9 +217,9 @@ ENTITY {
                     height = 357,
                     frame_count = 1,
                     shift = {0.248, -0.591},
-                    priority = "extra-high"
-                }
-            }
+                    priority = "extra-high",
+                },
+            },
         },
     },
     impact_category = "metal-large",

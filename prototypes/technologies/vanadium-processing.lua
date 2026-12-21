@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "vanadium-processing",
     icon = "__pyfusionenergygraphics__/graphics/technology/vanadium-processing.png",
@@ -8,80 +8,80 @@ TECHNOLOGY {
     effects = {
         {
             type = "unlock-recipe",
-            recipe = "vanabins"
+            recipe = "vanabins",
         },
         {
             type = "unlock-recipe",
-            recipe = "blue-liquor"
+            recipe = "blue-liquor",
         },
         {
             type = "unlock-recipe",
-            recipe = "vpulp1"
+            recipe = "vpulp1",
         },
         {
             type = "unlock-recipe",
-            recipe = "vpulp2"
+            recipe = "vpulp2",
         },
         {
             type = "unlock-recipe",
-            recipe = "vpulp3"
+            recipe = "vpulp3",
         },
         {
             type = "unlock-recipe",
-            recipe = "vpulp4"
+            recipe = "vpulp4",
         },
         {
             type = "unlock-recipe",
-            recipe = "vpulp5"
+            recipe = "vpulp5",
         },
         {
             type = "unlock-recipe",
-            recipe = "vpulp-precip"
+            recipe = "vpulp-precip",
         },
         {
             type = "unlock-recipe",
-            recipe = "pressured-vpulp"
+            recipe = "pressured-vpulp",
         },
         {
             type = "unlock-recipe",
-            recipe = "vanadates"
+            recipe = "vanadates",
         },
         {
             type = "unlock-recipe",
-            recipe = "vanadium-solution"
+            recipe = "vanadium-solution",
         },
         {
             type = "unlock-recipe",
-            recipe = "vanadium-concentrate"
+            recipe = "vanadium-concentrate",
         },
         {
             type = "unlock-recipe",
-            recipe = "organic-vanadate"
+            recipe = "organic-vanadate",
         },
         {
             type = "unlock-recipe",
-            recipe = "cobalt-solvent"
+            recipe = "cobalt-solvent",
         },
         {
             type = "unlock-recipe",
-            recipe = "solvent-separation"
+            recipe = "solvent-separation",
         },
         {
             type = "unlock-recipe",
-            recipe = "acid-strip-solution"
+            recipe = "acid-strip-solution",
         },
         {
             type = "unlock-recipe",
-            recipe = "pregnant-solution"
+            recipe = "pregnant-solution",
         },
         {
             type = "unlock-recipe",
-            recipe = "sodium-chlorate"
+            recipe = "sodium-chlorate",
         },
         {
             type = "unlock-recipe",
-            recipe = "vanadium-oxide"
-        }
+            recipe = "vanadium-oxide",
+        },
     },
     unit = {
         count = 300,
@@ -90,6 +90,6 @@ TECHNOLOGY {
             {"logistic-science-pack",   2},
             {"chemical-science-pack",   1},
         },
-        time = 70
-    }
+        time = 70,
+    },
 }

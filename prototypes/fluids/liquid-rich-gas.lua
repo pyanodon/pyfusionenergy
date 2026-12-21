@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "liquid-rich-gas",
     categories = {"compressor"},
@@ -7,16 +7,16 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "rich-gas", amount = 4},
         {type = "fluid", name = "water",    amount = 100},
-        {type = "fluid", name = "gasoline", amount = 5}
+        {type = "fluid", name = "gasoline", amount = 5},
     },
     results = {
         {type = "fluid", name = "steam",           amount = 100, temperature = 150, ignored_by_productivity = 100, ignored_by_stats = 100},
-        {type = "fluid", name = "liquid-rich-gas", amount = 4}
+        {type = "fluid", name = "liquid-rich-gas", amount = 4},
     },
     main_product = "liquid-rich-gas",
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "liquid-rich-gas",
     icon = "__pyfusionenergygraphics__/graphics/icons/liquid-rich-gas.png",
@@ -27,5 +27,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-fusion-fluids",
-    order = "d"
+    order = "d",
 }

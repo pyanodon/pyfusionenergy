@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "acetylene",
     icon = "__pyfusionenergygraphics__/graphics/technology/acetylene.png",
@@ -8,11 +8,11 @@ TECHNOLOGY {
     effects = {
         {
             type = "unlock-recipe",
-            recipe = "calcium-carbide"
+            recipe = "calcium-carbide",
         },
         {
             type = "unlock-recipe",
-            recipe = "acetylene"
+            recipe = "acetylene",
         },
     },
     unit = {
@@ -22,6 +22,6 @@ TECHNOLOGY {
             {"logistic-science-pack",   2},
             {"chemical-science-pack",   2},
         },
-        time = 30
-    }
+        time = 30,
+    },
 }

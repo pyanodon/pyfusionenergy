@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "phytoplankton",
     icon = "__pyfusionenergygraphics__/graphics/icons/phytoplankton.png",
@@ -9,5 +9,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-fusion-fluids",
-    order = "d"
+    order = "d",
 }

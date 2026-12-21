@@ -1,18 +1,18 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "vanadium-solution",
     categories = {"evaporator"},
     enabled = false,
     energy_required = 10,
     ingredients = {
-        {type = "fluid", name = "blue-liquor", amount = 300}
+        {type = "fluid", name = "blue-liquor", amount = 300},
     },
     results = {
-        {type = "fluid", name = "vanadium-solution", amount = 100}
-    }
+        {type = "fluid", name = "vanadium-solution", amount = 100},
+    },
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "vanadium-solution",
     icon = "__pyfusionenergygraphics__/graphics/icons/vanadium-solution.png",
@@ -23,5 +23,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-fusion-fluids",
-    order = "p"
+    order = "p",
 }

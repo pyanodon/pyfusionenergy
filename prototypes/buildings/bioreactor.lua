@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bio-reactor-mk01",
     energy_required = 0.5,
@@ -8,15 +8,15 @@ RECIPE {
         {type = "item", name = "gasturbinemk02",      amount = 1},
         {type = "item", name = "chemical-plant-mk01", amount = 2},
         {type = "item", name = "super-alloy",         amount = 35},
-        {type = "item", name = "steel-plate",         amount = 30}
+        {type = "item", name = "steel-plate",         amount = 30},
         --add glass
     },
     results = {
-        {type = "item", name = "bio-reactor-mk01", amount = 1}
-    }
+        {type = "item", name = "bio-reactor-mk01", amount = 1},
+    },
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "bio-reactor-mk01",
     icon = "__pyfusionenergygraphics__/graphics/icons/bio-reactor.png",
@@ -25,10 +25,10 @@ ITEM {
     subgroup = "py-fusion-buildings-miners",
     order = "d",
     place_result = "bio-reactor-mk01",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "bio-reactor-mk01",
     icon = "__pyfusionenergygraphics__/graphics/icons/bio-reactor.png",
@@ -49,7 +49,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 0.06
+            pollution = 0.06,
         },
     },
     energy_usage = "400kW",
@@ -67,16 +67,16 @@ ENTITY {
                     height = 236,
                     line_length = 8,
                     animation_speed = 0.3,
-                    priority = "medium"
-                }
-            }
+                    priority = "medium",
+                },
+            },
         },
         animation = {
             filename = "__pyfusionenergygraphics__/graphics/entity/bio-reactor/off.png",
             width = 246,
             height = 236,
             frame_count = 1,
-            shift = {0.312, -0.218}
+            shift = {0.312, -0.218},
         },
     },
     fluid_boxes_off_when_no_fluid_recipe = true,
@@ -88,7 +88,7 @@ ENTITY {
             pipe_covers = py.pipe_covers(true, true, true, true),
             volume = 100,
             pipe_connections = {{flow_direction = "output", position = {1.0, -3.0}, direction = defines.direction.north}},
-            priority = "extra-high"
+            priority = "extra-high",
         },
         --North2
         {
@@ -97,7 +97,7 @@ ENTITY {
             pipe_covers = py.pipe_covers(true, true, true, true),
             volume = 100,
             pipe_connections = {{flow_direction = "output", position = {-1.0, -3.0}, direction = defines.direction.north}},
-            priority = "extra-high"
+            priority = "extra-high",
         },
         --South
         {
@@ -106,7 +106,7 @@ ENTITY {
             pipe_covers = py.pipe_covers(true, true, true, true),
             volume = 100,
             pipe_connections = {{flow_direction = "input", position = {1.0, 3.0}, direction = defines.direction.south}},
-            priority = "extra-high"
+            priority = "extra-high",
         },
         --South2
         {
@@ -115,7 +115,7 @@ ENTITY {
             pipe_covers = py.pipe_covers(true, true, true, true),
             volume = 100,
             pipe_connections = {{flow_direction = "input", position = {-1.0, 3.0}, direction = defines.direction.south}},
-            priority = "extra-high"
+            priority = "extra-high",
         },
     },
     impact_category = "metal-large",

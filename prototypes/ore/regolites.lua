@@ -2,7 +2,7 @@
 data.raw.planet.nauvis.map_gen_settings.autoplace_controls["regolites"] = {}
 data.raw.planet.nauvis.map_gen_settings.autoplace_settings.entity.settings["regolites"] = {}
 
-data:extend {{
+data:extend{{
     type = "autoplace-control",
     name = "regolites",
     richness = true,
@@ -15,19 +15,19 @@ data:extend {{
 --     name = "regolites"
 -- }}
 
-data:extend {
+data:extend{
     {
         type = "noise-expression",
         name = "py_regolites_starting_area",
         -- 0% chance of spawning in starting area (tier == 0)
         -- Using this is equivalent to has_starting_area_placement = false
-        expression = "clamp(var('tier_from_start'), 0, 1)"
+        expression = "clamp(var('tier_from_start'), 0, 1)",
     },
     {
         type = "noise-expression",
         name = "py_regolites_desired_frequency",
         -- 1 in 48 chunks (each chunk is 64x64 tiles)
-        expression = "1 / (48 * 64^2)"
+        expression = "1 / (48 * 64^2)",
     },
     {
         -- We return the chance of spawning on any given tile here
@@ -36,17 +36,17 @@ data:extend {
         -- Our final chance, likely a very, very small decimal
         expression = [[
             py_regolites_starting_area * py_regolites_desired_frequency * var("control:regolites:frequency")
-        ]]
+        ]],
     },
     {
         -- We return the richness here, which is just the quantity the resource tile yields
         type = "noise-expression",
         name = "py_regolites_richness",
-        expression = "2^16 * var('distance') * var('control:regolites:richness')"
-    }
+        expression = "2^16 * var('distance') * var('control:regolites:richness')",
+    },
 }
 
-ENTITY {
+ENTITY{
     type = "resource",
     name = "regolites",
     category = "regolite",
@@ -62,7 +62,7 @@ ENTITY {
         mining_time = 4,
         results = {
             {type = "item", name = "regolite-rock", amount = 1},
-        }
+        },
     },
     resource_patch_search_radius = 12,
     collision_box = {{-3.5, -3.5}, {3.5, 3.5}},
@@ -75,7 +75,7 @@ ENTITY {
         -- We return the chance of spawning on any given tile here
         probability_expression = "py_regolites",
         -- We return the richness here, which is just the quantity the resource tile yields
-        richness_expression = "py_regolites_richness"
+        richness_expression = "py_regolites_richness",
     },
     stage_counts = {0},
     stages = {
@@ -86,7 +86,7 @@ ENTITY {
             height = 250,
             frame_count = 1,
             variation_count = 1,
-            shift = {0.35, -0.2}
-        }
-    }
+            shift = {0.35, -0.2},
+        },
+    },
 }

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "kimberlite-pulp",
     categories = {"mixer"},
@@ -8,19 +8,19 @@ RECIPE {
         {type = "item",  name = "kimberlite-grade3",  amount = 15},
         {type = "fluid", name = "aromatics",          amount = 100},
         {type = "fluid", name = "industrial-solvent", amount = 50},
-        {type = "item",  name = "lime",               amount = 25}
+        {type = "item",  name = "lime",               amount = 25},
     },
     results = {
-        {type = "fluid", name = "kimberlite-pulp", amount = 100}
+        {type = "fluid", name = "kimberlite-pulp", amount = 100},
     },
     main_product = "kimberlite-pulp",
     icon = "__pyfusionenergygraphics__/graphics/icons/mixer-kimberlite-pulp.png",
     icon_size = 32,
     subgroup = "py-fusion-fluids",
-    order = "j"
+    order = "j",
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "kimberlite-pulp",
     icon = "__pyfusionenergygraphics__/graphics/icons/kimberlite-pulp.png",
@@ -31,5 +31,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-fusion-fluids",
-    order = "i"
+    order = "i",
 }

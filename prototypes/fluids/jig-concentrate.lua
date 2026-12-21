@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "jig-diamond-concentrate",
     categories = {"jig"},
@@ -6,17 +6,17 @@ RECIPE {
     energy_required = 8,
     ingredients = {
         {type = "fluid", name = "diamond-concentrate", amount = 200},
-        {type = "fluid", name = "water",               amount = 500}
+        {type = "fluid", name = "water",               amount = 500},
     },
     results = {
-        {type = "fluid", name = "jig-concentrate",   amount = 100},
-        {type = "fluid", name = "muddy-sludge", amount = 250}
+        {type = "fluid", name = "jig-concentrate", amount = 100},
+        {type = "fluid", name = "muddy-sludge",    amount = 250},
     },
     main_product = "jig-concentrate",
     icon = "__pyfusionenergygraphics__/graphics/icons/jig-diamond-concentrate.png",
     icon_size = 32,
     subgroup = "py-fusion-fluids",
-    order = "j"
+    order = "j",
 }
 
 --[[
@@ -40,9 +40,10 @@ RECIPE {
     subgroup = "py-fusion-fluids",
     order = "j"
 }
-]] --
+]]
+   --
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "jig-concentrate",
     icon = "__pyfusionenergygraphics__/graphics/icons/jig-concentrate.png",
@@ -53,5 +54,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-fusion-fluids",
-    order = "i"
+    order = "i",
 }

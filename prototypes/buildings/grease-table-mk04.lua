@@ -3,11 +3,11 @@ local pipe_bottom = {
         filename = "__pyfusionenergygraphics__/graphics/entity/grease-table/bottom.png",
         priority = "high",
         width = 247,
-        height = 286
-    }
+        height = 286,
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "grease-table-mk04",
     energy_required = 1,
@@ -19,11 +19,11 @@ RECIPE {
         --{type = "item", name = 'nbfe-alloy', amount = 20}
     },
     results = {
-        {type = "item", name = "grease-table-mk04", amount = 1}
-    }
+        {type = "item", name = "grease-table-mk04", amount = 1},
+    },
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "grease-table-mk04",
     icon = "__pyfusionenergygraphics__/graphics/icons/grease-table-mk04.png",
@@ -32,10 +32,10 @@ ITEM {
     subgroup = "py-fusion-buildings-mk04",
     order = "e",
     place_result = "grease-table-mk04",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "grease-table-mk04",
     icon = "__pyfusionenergygraphics__/graphics/icons/grease-table-mk04.png",
@@ -57,7 +57,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 0.06
+            pollution = 0.06,
         },
     },
     energy_usage = "2000kW",
@@ -71,7 +71,7 @@ ENTITY {
                     line_length = 21,
                     frame_count = 140,
                     animation_speed = 0.3,
-                    shift = {-2.032, -1.0}
+                    shift = {-2.032, -1.0},
                 },
                 {
                     filename = "__pyfusionenergygraphics__/graphics/entity/grease-table/left-mask.png",
@@ -81,7 +81,7 @@ ENTITY {
                     frame_count = 140,
                     animation_speed = 0.3,
                     shift = {-2.032, -1.0},
-                    tint = {r = 1.0, g = 0.0, b = 1.0, a = 1.0}
+                    tint = {r = 1.0, g = 0.0, b = 1.0, a = 1.0},
                 },
                 {
                     filename = "__pyfusionenergygraphics__/graphics/entity/grease-table/mid.png",
@@ -90,7 +90,7 @@ ENTITY {
                     line_length = 21,
                     frame_count = 140,
                     animation_speed = 0.3,
-                    shift = {0.968, -1.0}
+                    shift = {0.968, -1.0},
                 },
                 {
                     filename = "__pyfusionenergygraphics__/graphics/entity/grease-table/mid-mask.png",
@@ -100,7 +100,7 @@ ENTITY {
                     frame_count = 140,
                     animation_speed = 0.3,
                     shift = {0.968, -1.0},
-                    tint = {r = 1.0, g = 0.0, b = 1.0, a = 1.0}
+                    tint = {r = 1.0, g = 0.0, b = 1.0, a = 1.0},
                 },
                 {
                     filename = "__pyfusionenergygraphics__/graphics/entity/grease-table/right.png",
@@ -109,7 +109,7 @@ ENTITY {
                     line_length = 21,
                     frame_count = 140,
                     animation_speed = 0.3,
-                    shift = {3.329, -1.0}
+                    shift = {3.329, -1.0},
                 },
                 {
                     filename = "__pyfusionenergygraphics__/graphics/entity/grease-table/right-mask.png",
@@ -119,9 +119,9 @@ ENTITY {
                     frame_count = 140,
                     animation_speed = 0.3,
                     shift = {3.329, -1.0},
-                    tint = {r = 1.0, g = 0.0, b = 1.0, a = 1.0}
-                }
-            }
+                    tint = {r = 1.0, g = 0.0, b = 1.0, a = 1.0},
+                },
+            },
         },
     },
     fluid_boxes = {
@@ -130,29 +130,29 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {-0.65, -4.95}, {0.5, 0.0}, {-0.5, 0.0}, pipe_bottom),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {-2.0, -3.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "input", position = {-2.0, -3.0}, direction = defines.direction.north}},
         },
         {
             production_type = "input",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {-0.65, -4.95}, {0.5, 0.0}, {-0.5, 0.0}, pipe_bottom),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {0.0, -3.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "input", position = {0.0, -3.0}, direction = defines.direction.north}},
         },
         {
             production_type = "input",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {-0.65, -4.95}, {0.5, 0.0}, {-0.5, 0.0}, pipe_bottom),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {2.0, -3.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "input", position = {2.0, -3.0}, direction = defines.direction.north}},
         },
         {
             production_type = "output",
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {-0.65, -4.95}, {0.5, 0.0}, {-0.5, 0.0}, pipe_bottom),
-            pipe_connections = {{flow_direction = "output", position = {0.0, 3.0}, direction = defines.direction.south}}
-        }
+            pipe_connections = {{flow_direction = "output", position = {0.0, 3.0}, direction = defines.direction.south}},
+        },
 
         --off_when_no_fluid_recipe = true
     },

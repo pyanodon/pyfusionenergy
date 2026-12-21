@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "vanadates",
     categories = {"carbonfilter"},
@@ -6,14 +6,14 @@ RECIPE {
     energy_required = 5,
     ingredients = {
         {type = "fluid", name = "pressured-vpulp", amount = 200},
-        {type = "item",  name = "active-carbon",   amount = 2}
+        {type = "item",  name = "active-carbon",   amount = 2},
     },
     results = {
-        {type = "fluid", name = "vanadates", amount = 100}
-    }
+        {type = "fluid", name = "vanadates", amount = 100},
+    },
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "vanadates",
     icon = "__pyfusionenergygraphics__/graphics/icons/vanadates.png",
@@ -24,5 +24,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-fusion-fluids",
-    order = "n"
+    order = "n",
 }

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "vanabins",
     categories = {"quenching-tower"},
@@ -6,14 +6,14 @@ RECIPE {
     energy_required = 4,
     ingredients = {
         {type = "fluid", name = "arthropod-blood", amount = 20},
-        {type = "fluid", name = "sulfuric-acid",   amount = 200}
+        {type = "fluid", name = "sulfuric-acid",   amount = 200},
     },
     results = {
-        {type = "fluid", name = "vanabins", amount = 100}
-    }
+        {type = "fluid", name = "vanabins", amount = 100},
+    },
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "vanabins",
     icon = "__pyfusionenergygraphics__/graphics/icons/vanabins.png",
@@ -24,5 +24,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-fusion-fluids",
-    order = "h"
+    order = "h",
 }

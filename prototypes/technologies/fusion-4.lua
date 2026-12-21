@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "fusion-mk04",
     icon = "__pyfusionenergygraphics__/graphics/technology/fusion-4.png",
@@ -8,12 +8,12 @@ TECHNOLOGY {
     effects = {
         {
             type = "unlock-recipe",
-            recipe = "b-h"
+            recipe = "b-h",
         },
         {
             type = "unlock-recipe",
-            recipe = "steam-exchange4"
-        }
+            recipe = "steam-exchange4",
+        },
     },
     unit = {
         count = 150,
@@ -23,8 +23,8 @@ TECHNOLOGY {
             {"chemical-science-pack",   3},
             {"military-science-pack",   3},
             {"production-science-pack", 3},
-            {"utility-science-pack",    3}
+            {"utility-science-pack",    3},
         },
-        time = 70
-    }
+        time = 70,
+    },
 }

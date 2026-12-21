@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "helium-processing-mk02",
     icon = "__pyfusionenergygraphics__/graphics/technology/helium-processing-mk02.png",
@@ -8,36 +8,36 @@ TECHNOLOGY {
     effects = {
         {
             type = "unlock-recipe",
-            recipe = "high-purified-gas"
+            recipe = "high-purified-gas",
         },
         {
             type = "unlock-recipe",
-            recipe = "rich-gas"
+            recipe = "rich-gas",
         },
         {
             type = "unlock-recipe",
-            recipe = "liquid-rich-gas"
+            recipe = "liquid-rich-gas",
         },
         {
             type = "unlock-recipe",
-            recipe = "liquid-rich-gas-distilation"
+            recipe = "liquid-rich-gas-distilation",
         },
         {
             type = "unlock-recipe",
-            recipe = "purier-helium"
+            recipe = "purier-helium",
         },
         {
             type = "unlock-recipe",
-            recipe = "helium"
+            recipe = "helium",
         },
         {
             type = "unlock-recipe",
-            recipe = "liquid-helium"
+            recipe = "liquid-helium",
         },
         {
             type = "unlock-recipe",
-            recipe = "evaporate-helium"
-        }
+            recipe = "evaporate-helium",
+        },
     },
     unit = {
         count = 40,
@@ -45,8 +45,8 @@ TECHNOLOGY {
             {"automation-science-pack", 3},
             {"logistic-science-pack",   2},
             {"chemical-science-pack",   2},
-            {"production-science-pack", 1}
+            {"production-science-pack", 1},
         },
-        time = 75
-    }
+        time = 75,
+    },
 }

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "blue-liquor",
     categories = {"thickener"},
@@ -7,14 +7,14 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "vanabins",      amount = 60},
         {type = "fluid", name = "water",         amount = 100},
-        {type = "item",  name = "tailings-dust", amount = 30}
+        {type = "item",  name = "tailings-dust", amount = 30},
     },
     results = {
-        {type = "fluid", name = "blue-liquor", amount = 200}
-    }
+        {type = "fluid", name = "blue-liquor", amount = 200},
+    },
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "blue-liquor",
     icon = "__pyfusionenergygraphics__/graphics/icons/blue-liquor.png",
@@ -25,5 +25,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-fusion-fluids",
-    order = "i"
+    order = "i",
 }

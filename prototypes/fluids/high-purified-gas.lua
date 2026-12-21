@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "high-purified-gas",
     categories = {"fluid-separator"},
@@ -6,16 +6,16 @@ RECIPE {
     energy_required = 10,
     ingredients = {
         {type = "fluid", name = "dry-gas-stream", amount = 10},
-        {type = "fluid", name = "ethanolamine",   amount = 25}
+        {type = "fluid", name = "ethanolamine",   amount = 25},
     },
     results = {
         {type = "fluid", name = "high-purified-gas", amount = 100},
-        {type = "fluid", name = "carbon-dioxide",    amount = 30}
+        {type = "fluid", name = "carbon-dioxide",    amount = 30},
     },
-    main_product = "high-purified-gas"
+    main_product = "high-purified-gas",
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "high-purified-gas",
     icon = "__pyfusionenergygraphics__/graphics/icons/high-purified-gas.png",
@@ -26,5 +26,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-fusion-fluids",
-    order = "d"
+    order = "d",
 }

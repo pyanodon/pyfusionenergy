@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "regolite-mining",
     icon = "__pyfusionenergygraphics__/graphics/technology/regolite-mining.png",
@@ -8,28 +8,28 @@ TECHNOLOGY {
     effects = {
         {
             type = "unlock-recipe",
-            recipe = "regolite-mine"
+            recipe = "regolite-mine",
         },
         {
             type = "unlock-recipe",
-            recipe = "crush-regolite"
+            recipe = "crush-regolite",
         },
         {
             type = "unlock-recipe",
-            recipe = "regolite-recrush"
+            recipe = "regolite-recrush",
         },
         {
             type = "unlock-recipe",
-            recipe = "milling-regolite"
+            recipe = "milling-regolite",
         },
         {
             type = "unlock-recipe",
-            recipe = "regolite-calcination"
+            recipe = "regolite-calcination",
         },
         {
             type = "unlock-recipe",
-            recipe = "calcinate-separation"
-        }
+            recipe = "calcinate-separation",
+        },
     },
     unit = {
         count = 35,
@@ -37,8 +37,8 @@ TECHNOLOGY {
             {"automation-science-pack", 2},
             {"logistic-science-pack",   2},
             {"chemical-science-pack",   2},
-            {"production-science-pack", 1}
+            {"production-science-pack", 1},
         },
-        time = 75
-    }
+        time = 75,
+    },
 }

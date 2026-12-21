@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "fusion-mk03",
     icon = "__pyfusionenergygraphics__/graphics/technology/fusion-3.png",
@@ -8,28 +8,28 @@ TECHNOLOGY {
     effects = {
         {
             type = "unlock-recipe",
-            recipe = "fusion-reactor-mk02"
+            recipe = "fusion-reactor-mk02",
         },
         {
             type = "unlock-recipe",
-            recipe = "dt-he3"
+            recipe = "dt-he3",
         },
         {
             type = "unlock-recipe",
-            recipe = "steam-exchange3"
+            recipe = "steam-exchange3",
         },
         {
             type = "unlock-recipe",
-            recipe = "agzn-alloy"
+            recipe = "agzn-alloy",
         },
         {
             type = "unlock-recipe",
-            recipe = "silver-foam"
+            recipe = "silver-foam",
         },
         {
             type = "unlock-recipe",
-            recipe = "he3-separation"
-        }
+            recipe = "he3-separation",
+        },
     },
     unit = {
         count = 70,
@@ -39,8 +39,8 @@ TECHNOLOGY {
             {"chemical-science-pack",   3},
             {"military-science-pack",   3},
             {"production-science-pack", 3},
-            {"utility-science-pack",    2}
+            {"utility-science-pack",    2},
         },
-        time = 70
-    }
+        time = 70,
+    },
 }

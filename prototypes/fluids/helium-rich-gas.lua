@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "helium-rich-gas",
     icon = "__pyfusionenergygraphics__/graphics/icons/helium-rich-gas.png",
@@ -9,5 +9,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-fusion-gases",
-    order = "c"
+    order = "c",
 }

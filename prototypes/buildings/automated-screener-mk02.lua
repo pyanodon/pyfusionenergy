@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "automated-screener-mk02",
     energy_required = 1,
@@ -7,14 +7,14 @@ RECIPE {
         {type = "item", name = "automated-screener-mk01", amount = 1},
         {type = "item", name = "engine-unit",             amount = 3},
         {type = "item", name = "nexelit-plate",           amount = 15},
-        {type = "item", name = "advanced-circuit",        amount = 10}
+        {type = "item", name = "advanced-circuit",        amount = 10},
     },
     results = {
-        {type = "item", name = "automated-screener-mk02", amount = 1}
-    }
+        {type = "item", name = "automated-screener-mk02", amount = 1},
+    },
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "automated-screener-mk02",
     icon = "__pyfusionenergygraphics__/graphics/icons/automated-screener-mk02.png",
@@ -23,10 +23,10 @@ ITEM {
     subgroup = "py-fusion-buildings-mk02",
     order = "d",
     place_result = "automated-screener-mk02",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "automated-screener-mk02",
     icon = "__pyfusionenergygraphics__/graphics/icons/automated-screener-mk02.png",
@@ -47,7 +47,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 0.06
+            pollution = 0.06,
         },
     },
     energy_usage = "800kW",
@@ -61,7 +61,7 @@ ENTITY {
                     line_length = 21,
                     frame_count = 150,
                     animation_speed = 0.4,
-                    shift = {-2.032, -0.5}
+                    shift = {-2.032, -0.5},
                 },
                 {
                     filename = "__pyfusionenergygraphics__/graphics/entity/automated-screener/left-mask.png",
@@ -71,7 +71,7 @@ ENTITY {
                     frame_count = 150,
                     animation_speed = 0.4,
                     shift = {-2.032, -0.5},
-                    tint = {r = 1.0, g = 0.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 0.0, b = 0.0, a = 1.0},
                 },
                 {
                     filename = "__pyfusionenergygraphics__/graphics/entity/automated-screener/mid.png",
@@ -80,7 +80,7 @@ ENTITY {
                     line_length = 21,
                     frame_count = 150,
                     animation_speed = 0.4,
-                    shift = {0.968, -0.5}
+                    shift = {0.968, -0.5},
                 },
                 {
                     filename = "__pyfusionenergygraphics__/graphics/entity/automated-screener/mid-mask.png",
@@ -90,7 +90,7 @@ ENTITY {
                     frame_count = 150,
                     animation_speed = 0.4,
                     shift = {0.968, -0.5},
-                    tint = {r = 1.0, g = 0.0, b = 0.0, a = 1.0}
+                    tint = {r = 1.0, g = 0.0, b = 0.0, a = 1.0},
                 },
                 {
                     filename = "__pyfusionenergygraphics__/graphics/entity/automated-screener/right.png",
@@ -99,7 +99,7 @@ ENTITY {
                     line_length = 21,
                     frame_count = 150,
                     animation_speed = 0.4,
-                    shift = {3.032, -0.5}
+                    shift = {3.032, -0.5},
                 },
                 {
                     filename = "__pyfusionenergygraphics__/graphics/entity/automated-screener/right-mask.png",
@@ -109,9 +109,9 @@ ENTITY {
                     frame_count = 150,
                     animation_speed = 0.4,
                     shift = {3.032, -0.5},
-                    tint = {r = 1.0, g = 0.0, b = 0.0, a = 1.0}
-                }
-            }
+                    tint = {r = 1.0, g = 0.0, b = 0.0, a = 1.0},
+                },
+            },
         },
     },
     impact_category = "metal-large",

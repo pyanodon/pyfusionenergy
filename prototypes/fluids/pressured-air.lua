@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pressured-air",
     categories = {"vacuum"},
@@ -6,11 +6,11 @@ RECIPE {
     energy_required = 2,
     ingredients = {},
     results = {
-        {type = "fluid", name = "pressured-air", amount = 200}
-    }
+        {type = "fluid", name = "pressured-air", amount = 200},
+    },
 }:add_unlock("fluid-pressurization")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "pressured-air",
     icon = "__pyfusionenergygraphics__/graphics/icons/pressured-air.png",
@@ -21,5 +21,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-fusion-gases",
-    order = "c"
+    order = "c",
 }

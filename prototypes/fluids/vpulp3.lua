@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "vpulp3",
     categories = {"agitator"},
@@ -6,19 +6,19 @@ RECIPE {
     energy_required = 5,
     ingredients = {
         {type = "fluid", name = "vpulp2",        amount = 100},
-        {type = "fluid", name = "petroleum-gas", amount = 100}
+        {type = "fluid", name = "petroleum-gas", amount = 100},
     },
     results = {
-        {type = "fluid", name = "vpulp3", amount = 100}
+        {type = "fluid", name = "vpulp3", amount = 100},
     },
     main_product = "vpulp3",
     icon = "__pyfusionenergygraphics__/graphics/icons/agitation-vpulp3.png",
     icon_size = 32,
     subgroup = "py-fusion-fluids",
-    order = "l"
+    order = "l",
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "vpulp3",
     icon = "__pyfusionenergygraphics__/graphics/icons/vpulp3.png",
@@ -29,5 +29,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-fusion-fluids",
-    order = "l"
+    order = "l",
 }

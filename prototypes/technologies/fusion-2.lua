@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "fusion-mk02",
     icon = "__pyfusionenergygraphics__/graphics/technology/fusion-2.png",
@@ -8,16 +8,16 @@ TECHNOLOGY {
     effects = {
         {
             type = "unlock-recipe",
-            recipe = "dt-fusion"
+            recipe = "dt-fusion",
         },
         {
             type = "unlock-recipe",
-            recipe = "reinforced-wall-shield"
+            recipe = "reinforced-wall-shield",
         },
         {
             type = "unlock-recipe",
-            recipe = "steam-exchange2"
-        }
+            recipe = "steam-exchange2",
+        },
     },
     unit = {
         count = 120,
@@ -25,8 +25,8 @@ TECHNOLOGY {
             {"automation-science-pack", 3},
             {"logistic-science-pack",   2},
             {"chemical-science-pack",   1},
-            {"production-science-pack", 1}
+            {"production-science-pack", 1},
         },
-        time = 70
-    }
+        time = 70,
+    },
 }

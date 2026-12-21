@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "fluid-pressurization",
     icon = "__pyfusionenergygraphics__/graphics/technology/fluid-pressurization.png",
@@ -13,6 +13,6 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"chemical-science-pack",   1},
         },
-        time = 30
-    }
+        time = 30,
+    },
 }

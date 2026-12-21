@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "molybdenum-processing",
     icon = "__pyfusionenergygraphics__/graphics/technology/molybdenum-processing.png",
@@ -8,32 +8,32 @@ TECHNOLOGY {
     effects = {
         {
             type = "unlock-recipe",
-            recipe = "molybdenite-pulp"
+            recipe = "molybdenite-pulp",
         },
         {
             type = "unlock-recipe",
-            recipe = "mo-mine"
+            recipe = "mo-mine",
         },
         {
             type = "unlock-recipe",
-            recipe = "molybdenum-pulp"
+            recipe = "molybdenum-pulp",
         },
         {
             type = "unlock-recipe",
-            recipe = "molybdenum-concentrate"
+            recipe = "molybdenum-concentrate",
         },
         {
             type = "unlock-recipe",
-            recipe = "molybdenum-filtration"
+            recipe = "molybdenum-filtration",
         },
         {
             type = "unlock-recipe",
-            recipe = "molybdenum-oxide"
+            recipe = "molybdenum-oxide",
         },
         {
             type = "unlock-recipe",
-            recipe = "molybdenum-plate"
-        }
+            recipe = "molybdenum-plate",
+        },
     },
     unit = {
         count = 30,
@@ -43,6 +43,6 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             --{"production-science-pack", 1}
         },
-        time = 70
-    }
+        time = 70,
+    },
 }

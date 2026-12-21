@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "vanadium-concentrate",
     categories = {"mixer"},
@@ -8,16 +8,16 @@ RECIPE {
         {type = "fluid", name = "industrial-solvent", amount = 200},
         {type = "fluid", name = "hydrogen-peroxide",  amount = 100},
         {type = "fluid", name = "vanadium-solution",  amount = 100},
-        {type = "item",  name = "chromium",           amount = 5}
+        {type = "item",  name = "chromium",           amount = 5},
     },
     results = {
         {type = "fluid", name = "vanadium-concentrate", amount = 100},
-        {type = "fluid", name = "used-solvent",         amount = 300}
+        {type = "fluid", name = "used-solvent",         amount = 300},
     },
-    main_product = "vanadium-concentrate"
+    main_product = "vanadium-concentrate",
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "vanadium-concentrate",
     icon = "__pyfusionenergygraphics__/graphics/icons/vanadium-concentrate.png",
@@ -28,5 +28,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-fusion-fluids",
-    order = "q"
+    order = "q",
 }

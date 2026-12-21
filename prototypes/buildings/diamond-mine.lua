@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "diamond-mine",
     energy_required = 1,
@@ -8,14 +8,14 @@ RECIPE {
         {type = "item", name = "electric-engine-unit", amount = 15},
         {type = "item", name = "nbfe-alloy",           amount = 30},
         {type = "item", name = "steel-plate",          amount = 100},
-        {type = "item", name = "advanced-circuit",     amount = 30} --updated-bob basic-electronic-circuit-board
+        {type = "item", name = "advanced-circuit",     amount = 30}, --updated-bob basic-electronic-circuit-board
     },
     results = {
-        {type = "item", name = "diamond-mine", amount = 1}
-    }
+        {type = "item", name = "diamond-mine", amount = 1},
+    },
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "diamond-mine",
     icon = "__pyfusionenergygraphics__/graphics/icons/diamond-mine.png",
@@ -24,10 +24,10 @@ ITEM {
     subgroup = "py-fusion-buildings-miners",
     order = "a",
     place_result = "diamond-mine",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "mining-drill",
     name = "diamond-mine",
     icon = "__pyfusionenergygraphics__/graphics/icons/diamond-mine.png",
@@ -49,7 +49,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 0.06
+            pollution = 0.06,
         },
     },
     energy_usage = "2000kW",
@@ -58,7 +58,7 @@ ENTITY {
     radius_visualisation_picture = {
         filename = "__base__/graphics/entity/electric-mining-drill/electric-mining-drill-radius-visualization.png",
         width = 12,
-        height = 12
+        height = 12,
     },
     circuit_connector = circuit_connector_definitions["diamond-mine"],
     circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
@@ -72,7 +72,7 @@ ENTITY {
                     line_length = 15,
                     frame_count = 100,
                     animation_speed = 0.2,
-                    shift = {-1.5, -0.0}
+                    shift = {-1.5, -0.0},
                 },
                 {
                     filename = "__pyfusionenergygraphics__/graphics/entity/diamond-mine/diamond-right.png",
@@ -81,14 +81,14 @@ ENTITY {
                     line_length = 15,
                     frame_count = 100,
                     animation_speed = 0.2,
-                    shift = {2.624, -0.0}
-                }
-            }
+                    shift = {2.624, -0.0},
+                },
+            },
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyfusionenergygraphics__/sounds/diamond-mine.ogg", volume = 1.0},
         idle_sound = {filename = "__pyfusionenergygraphics__/sounds/diamond-mine.ogg", volume = 0.3},
-    }
+    },
 }

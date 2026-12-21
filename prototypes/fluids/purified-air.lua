@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "purified-air",
     categories = {"carbonfilter"},
@@ -6,14 +6,14 @@ RECIPE {
     energy_required = 1,
     ingredients = {
         {type = "fluid", name = "pressured-air", amount = 100},
-        {type = "item",  name = "active-carbon", amount = 3}
+        {type = "item",  name = "active-carbon", amount = 3},
     },
     results = {
-        {type = "fluid", name = "purified-air", amount = 50}
-    }
+        {type = "fluid", name = "purified-air", amount = 50},
+    },
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "purified-air",
     icon = "__pyfusionenergygraphics__/graphics/icons/purified-air.png",
@@ -24,5 +24,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-fusion-gases",
-    order = "c"
+    order = "c",
 }

@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "jig-grade3",
     icon = "__pyfusionenergygraphics__/graphics/icons/jig3.png",
@@ -9,5 +9,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-fusion-fluids",
-    order = "j"
+    order = "j",
 }

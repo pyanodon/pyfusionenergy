@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "proton",
     icon = "__pyfusionenergygraphics__/graphics/icons/proton.png",
@@ -9,5 +9,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-fusion-fluids",
-    order = "c"
+    order = "c",
 }
